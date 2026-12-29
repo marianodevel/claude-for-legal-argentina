@@ -1,0 +1,22 @@
+{
+  "_comment": "Plantilla opcional de servidores MCP para Antigravity. Copiar a .agents/mcp_config.json (ignorado por git) y completar solo los conectores que uses. Ver CONNECTORS.md y la sección mcp-legal-ar de argentina/CLAUDE.md.",
+  "mcpServers": {
+    "mcp-legal-ar": {
+      "command": "npx",
+      "args": ["-y", "mcp-legal-ar"],
+      "env": {
+        "INFOLEG_ENABLED": "true",
+        "SAIJ_ENABLED": "true"
+      },
+      "disabled": true
+    },
+    "courtlistener": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/courtlistener-mcp"],
+      "env": {
+        "COURTLISTENER_API_KEY": "${COURTLISTENER_API_KEY}"
+      },
+      "disabled": true
+    }
+  }
+}

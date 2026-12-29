@@ -2,6 +2,8 @@
 
 **60 seconds.** This gets you to using your plugins.
 
+> **Using Antigravity, OpenCode, Codex CLI, Cursor, or Gemini CLI?** See [MULTIAGENT.md](MULTIAGENT.md) — this repository ships `AGENTS.md`, `.agents/skills/` (12 Argentine skills), `.agents/skills.json` (118 collision-free upstream skills), `opencode.json`, `.opencode/{commands,agents}/`, and cross-platform global installers (`scripts/install-agents.sh` / `.ps1`).
+
 ## Install in Claude Cowork
 1. [Install Claude Desktop](https://claude.com/download)
 2. Get access to Claude Cowork

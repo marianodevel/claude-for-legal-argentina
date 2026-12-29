@@ -1,0 +1,98 @@
+{
+  "entries": [
+    {
+      "path": "commercial-legal/skills"
+    },
+    {
+      "path": "privacy-legal/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize",
+        "matter-workspace"
+      ]
+    },
+    {
+      "path": "product-legal/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize",
+        "matter-workspace"
+      ]
+    },
+    {
+      "path": "corporate-legal/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize",
+        "matter-workspace"
+      ]
+    },
+    {
+      "path": "employment-legal/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize",
+        "matter-workspace"
+      ]
+    },
+    {
+      "path": "regulatory-legal/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize",
+        "matter-workspace"
+      ]
+    },
+    {
+      "path": "ai-governance-legal/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize",
+        "matter-workspace",
+        "policy-monitor",
+        "reg-gap-analysis",
+        "use-case-triage"
+      ]
+    },
+    {
+      "path": "litigation-legal/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize",
+        "matter-workspace"
+      ]
+    },
+    {
+      "path": "law-student/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize"
+      ]
+    },
+    {
+      "path": "legal-clinic/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize"
+      ]
+    },
+    {
+      "path": "legal-builder-hub/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize"
+      ]
+    },
+    {
+      "path": "ip-legal/skills",
+      "exclude": [
+        "cold-start-interview",
+        "customize",
+        "matter-workspace"
+      ]
+    },
+    {
+      "path": "external_plugins/cocounsel-legal/skills"
+    }
+  ]
+}

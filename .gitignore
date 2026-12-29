@@ -6,3 +6,6 @@
 __pycache__/
 *.pyc
 instaladores/_update.log
+argentina/legal.local.md
+.agents/mcp_config.json
+opencode.local.json
