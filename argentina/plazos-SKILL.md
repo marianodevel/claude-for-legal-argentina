@@ -14,6 +14,8 @@ description: Computa plazos procesales y administrativos bajo derecho argentino:
 
 ---
 
+> **Santa Cruz:** en causas provinciales usar `argentina/santacruz/plazos-santacruz-SKILL.md`, no esta skill.
+
 ## Alcance de esta skill
 
 Esta skill computa plazos procesales y administrativos bajo derecho argentino. Cubre:

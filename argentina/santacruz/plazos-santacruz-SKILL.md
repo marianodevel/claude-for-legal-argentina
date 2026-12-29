@@ -1,0 +1,86 @@
+---
+name: plazos-procesales-santa-cruz
+description: Computa plazos procesales civiles y comerciales de la Provincia de Santa Cruz (CPCC Ley 1418 y reforma Ley 3453), con receso del 21/12 al 31/01, notificación electrónica y cargo. Usar ante cualquier vencimiento en un expediente provincial de Santa Cruz, en lugar de la skill general de plazos.
+---
+
+# Skill · Plazos procesales · Santa Cruz (civil y comercial)
+
+> Reemplaza a argentina/plazos-SKILL.md en causas provinciales de Santa Cruz.
+> Etiquetas y fuentes [F1] a [F5]: ver argentina/santacruz-CLAUDE.md.
+
+## Antes de calcular
+
+Pedir lo que falte: tipo de proceso, acto, forma y fecha/hora de notificación, distancia a la sede del juzgado y si hay habilitación de feria. Sin fecha de notificación no se calcula.
+
+## Días inhábiles
+
+| Inhábil | Estado |
+|---|---|
+| Sábados y domingos | [CONFIRMADO] [F4] |
+| Del 21 de diciembre al 31 de enero, inclusive | [CONFIRMADO] [F4] |
+| Feriados nacionales | [CONFIRMADO] [F4] |
+| Feriados dispuestos por la Cámara de Diputados o el Poder Ejecutivo provincial | [CONFIRMADO] [F4]; controlar cuáles rigen cada año |
+| Feriados judiciales y suspensiones que declare el TSJ | [CONFIRMADO] [F3] [F4]; buscar la resolución del período |
+| 27 de octubre | [A VERIFICAR] |
+| Feria de invierno 2027 | [PENDIENTE] depende de resolución del TSJ |
+
+No aplicar la feria de enero nacional ni de PBA: en Santa Cruz el receso empieza el 21/12.
+Los asuetos de la Administración Pública no se presumen judiciales.
+
+## Cómputo
+
+- El plazo corre desde la notificación; no se cuenta el día de la diligencia ni los inhábiles (art. 157). **[CONFIRMADO]** [F1]
+- Los plazos son perentorios (art. 156). **[CONFIRMADO]** [F1]
+- Distancia: un día más cada 200 km o fracción no menor de 100 (art. 159). **[CONFIRMADO]** [F1]
+- Cargo: vencido el horario, el escrito puede presentarse el día hábil inmediato dentro de las dos primeras horas de despacho (art. 124). **[CONFIRMADO]** [F1]. No fijar un horario de reloj sin conocer el horario vigente del tribunal.
+
+## Notificaciones
+
+- Por nota (art. 134): martes y viernes hábiles siguientes a la resolución, salvo que corresponda cédula. **[CONFIRMADO]** [F2]
+- Electrónica (art. 7 del Reglamento): se tiene por diligenciada en la fecha y hora de emisión del servidor; horario hábil de 7 a 20; si es inhábil, pasa al siguiente día y hora hábil. **[CONFIRMADO]** [F5]
+- El reglamento de 2018 empezó por algunas localidades; su extensión a toda la provincia (2020) y obligatoriedad son **[A VERIFICAR]**.
+
+## Tabla de plazos (días hábiles)
+
+| Acto | Plazo | Art. CPCC | Estado |
+|---|---|---|---|
+| Contestar demanda, ordinario (Provincia o municipio: no menos de 30) | 15 | 315 | [CONFIRMADO] [F1] |
+| Excepciones previas, ordinario | primeros 10 | 323 | [A VERIFICAR] [F1] |
+| Contestar demanda, sumarísimo | 5 | 476 | [A VERIFICAR] [F2] |
+| Resto de plazos del sumarísimo | 3 (salvo fundar apelación y contestar memorial: 5) | 476 | [A VERIFICAR] [F2] |
+| Oposición a sentencia monitoria | 10 | 468 | [A VERIFICAR] [F2] |
+| Reposición | 3 | 240 | [CONFIRMADO] [F1] |
+| Apelación | 5 | 245 | [A VERIFICAR] el supuesto exacto [F1] |
+| Expresión de agravios (ordinario / sumarísimo) | 10 / 5 | 258 | [CONFIRMADO] [F2] |
+| Alegato | 6 | 261 | [A VERIFICAR] [F2] |
+| Queja por apelación denegada (más art. 159) | 5 | 279 | [CONFIRMADO] [F2] |
+| Casación | 10 | 281 sexies | [CONFIRMADO] [F2] |
+
+Los artículos con fuente [F1] se toman del texto anterior a la reforma: no figuran entre los modificados en la parte relevada de la Ley 3453, pero conviene cotejarlos.
+
+El juez o la ley especial pueden fijar otro plazo: prevalece el de la providencia o la norma especial.
+
+## Caducidad de instancia (art. 288) [CONFIRMADO] [F2]
+
+- 6 meses: primera o única instancia.
+- 3 meses: segunda instancia, sumarísimo, ejecución e incidentes.
+- 1 mes: incidente de caducidad.
+
+El cómputo en meses y la incidencia de la feria se rigen por reglas propias: leer el texto vigente de los artículos siguientes antes de dar una fecha. **[PENDIENTE]**
+
+## Salida obligatoria
+
+1. Vencimiento y, aparte, el cargo del art. 124.
+2. Fecha de notificación efectiva y por qué.
+3. Lista de inhábiles descontados.
+4. Cada dato [A VERIFICAR] o [PENDIENTE] usado, en una alerta visible.
+
+## Casos de control
+
+**A.** Cédula en papel diligenciada el viernes 18/12/2026, plazo de 5 días, sin distancia.
+No corren 19 y 20 (fin de semana) ni del 21/12 al 31/01. Se cuentan 1, 2, 3, 4 y 5/02/2027. **Vence el viernes 5/02/2027**; cargo el miércoles 10/02 (8 y 9/02 son Carnaval).
+
+**B.** Notificación electrónica emitida el 29/12/2026, plazo de 5 días.
+Se tiene por practicada el lunes 1/02/2027. Se cuentan 2, 3, 4, 5 y 10/02 (8 y 9 Carnaval). **Vence el miércoles 10/02/2027**; cargo el jueves 11/02.
+
+Ambos casos suponen que no haya otros inhábiles dispuestos para 2027.
