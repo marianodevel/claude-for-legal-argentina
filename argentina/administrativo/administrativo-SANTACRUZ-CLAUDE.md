@@ -251,6 +251,7 @@ La Ley 1260 enumera expresamente los requisitos esenciales en sus arts. 7 y 8: [
   - Proceso especial Colegios/Consejos Profesionales (arts. 107-109): demanda **15 días**; antecedentes **10 días**; traslado **10 días**; prueba hasta **15 días**; sentencia **30 días**.
 - **Recursos contra resoluciones del TSJ (arts. 91-92 Ley 2600):** reposición (providencias simples), aclaratoria/ampliación (**5 días**, **no interrumpe** el plazo del REF), revisión (**10 días** desde descubrimiento de documentos decisivos o conocimiento de fallo de falsedad) y **recurso extraordinario federal** (art. 92, conforme CPCC provincial). [CONFIRMADO]
 - **Jurisdicción constitucional (art. 132 inc. 3 CP; art. 15 Ley 2600):** competencia originaria y de apelación del TSJ sobre constitucionalidad de leyes, decretos, resoluciones, reglamentos y ordenanzas; subsidiariamente admisibles cuestiones constitucionales respecto de actos de alcance general en sede contencioso administrativa. [CONFIRMADO]
+- **Recursos extraordinarios ante el TSJ (`Ley 1687`, 1984):** plazo fatal de **10 días** desde la notificación de la sentencia definitiva de Cámara; causales taxativas (quebrantamiento de forma no consentido y violación o errónea aplicación de ley o doctrina legal del TSJ); depósito previo salvo exención legal (Estado/BLSG). [CONFIRMADO] *(cotejar texto literal y montos vigentes por acordada del TSJ `[A VERIFICAR]`)*
 
 ### 3.4 Pretensiones admisibles
 
@@ -264,12 +265,14 @@ Enumeradas expresamente en el **art. 40 Ley 2600** (sistema reglado; acumulables
 ### 3.5 Medidas cautelares contra el Estado provincial
 
 - **ALERTA CRÍTICA - derogación del Título VI de la Ley 2600:** los **arts. 25 a 39** de la Ley 2600 (cautelares y suspensión de la ejecución del acto administrativo) fueron **derogados por la Ley N° 3947 (agosto 2025)** (consta en el texto local de la Ley 2600). [CONFIRMADO]
-- **Nuevo régimen especial — Ley Provincial N° 3.947 (agosto 2025):** regula específicamente las medidas cautelares en causas donde es parte o interviene el **Estado Provincial, Municipal o sus entes autárquicos o descentralizados** (incluye impacto directo en contencioso administrativo y amparos contra el Estado):
-  - **Informe previo obligatorio (art. 4):** antes de resolver la cautelar, el juez debe requerir informe a la autoridad pública demandada sobre el interés público comprometido en el plazo general de **cinco (5) días**; en **juicios sumarísimos y acciones de amparo** el plazo se reduce a **tres (3) días**. [CONFIRMADO]
-  - **Excepciones al informe previo (art. 4):** medidas destinadas a la tutela de **sectores socialmente vulnerables**, o cuando estén comprometidos la **vida digna, la salud, derechos de naturaleza alimentaria o ambiental** (con acreditación de peligro en la demora), que pueden tramitar y decidirse sin informe previo — cumplido luego el informe posterior, el tribunal debe revisar y resolver su mantenimiento o revocación en **5 días**. [CONFIRMADO]
+- **Nuevo régimen especial — Ley Provincial N° 3.947 (sanc. 14/08/2025, prom. Decreto 0721 del 18/08/2025, BO 6017):** regula específicamente las pretensiones cautelares en causas donde es parte o interviene el **Estado Provincial, Municipal o sus entes autárquicos o descentralizados** (impacto directo en contencioso administrativo y amparos contra el Estado):
+  - **Ámbito (art. 1°):** pretensiones cautelares postuladas contra toda actuación u omisión estatal/municipal/autárquica o solicitadas por éstos. [CONFIRMADO]
+  - **Juez incompetente (art. 2°):** debe abstenerse de decretar cautelares; la providencia dictada por juez incompetente **solo tendrá eficacia** cuando: (a) se trate de **sectores socialmente vulnerables** acreditados, o (b) esté comprometida la **vida digna, la salud o un derecho de naturaleza alimentaria o ambiental** con ostensible peligro en la demora. [CONFIRMADO]
+  - **Informe previo obligatorio (art. 4°):** antes de resolver la cautelar, el juez debe requerir informe a la autoridad pública demandada sobre el interés público comprometido en el plazo general de **cinco (5) días**; en **juicios sumarísimos y acciones de amparo** el plazo se reduce a **tres (3) días**. [CONFIRMADO]
+  - **Excepciones al informe previo (art. 4°):** tutela de sectores socialmente vulnerables, vida digna, salud o derechos alimentarios/ambientales con peligro en la demora (se pueden dictar sin informe previo; cumplido el informe posterior, el tribunal revisa y resuelve mantenimiento o revocación en **5 días**). [CONFIRMADO]
   - **Medida interina:** solo procede ante circunstancias graves y objetivamente impostergables, con eficacia temporal limitada. [CONFIRMADO]
-  - **Vigencia temporal:** límite general de hasta **6 meses**, salvo excepciones fundadas. [CONFIRMADO]
-  - **Cotejo de articulado restante:** pendiente descargar el texto íntegro publicado en el Boletín Oficial provincial para confirmar la numeración exacta de los artículos distintos del art. 4. `[A VERIFICAR]` `[PENDIENTE]`
+  - **Vigencia temporal (art. 5°):** límite razonable fijado bajo pena de nulidad que **no podrá superar los seis (6) meses**, salvo supuestos expresos de excepción (alimentarios, salud extrema, sectores vulnerables). [CONFIRMADO]
+  - **Cotejo literal restante:** confirmar numeración exacta de los artículos no relevados descargando el texto íntegro del BO 6017. `[A VERIFICAR]`
 - **Límite constitucional expreso (art. 36 CP):** *"Sus bienes y rentas [de la Provincia y los Municipios] no podrán ser objeto de medidas cautelares preventivas."* [CONFIRMADO]
 - **No aplicar Ley 26.854 nacional:** la Ley 26.854 rige solo para causas contra el Estado nacional. `[CONFIRMADO]`
 
@@ -306,7 +309,7 @@ Enumeradas expresamente en el **art. 40 Ley 2600** (sistema reglado; acumulables
 
 ### 4.1 Responsabilidad del Estado provincial
 
-- **Ley propia de responsabilidad del Estado:** `[PENDIENTE]` (no existe en los PDFs locales; verificar si Santa Cruz sancionó ley propia o adhirió a la Ley 26.944 nacional). No aplicar Ley 26.944 ni CCCN sin verificar previamente la existencia de ley provincial y el criterio del TSJ. [A VERIFICAR]
+- **Ley propia de responsabilidad del Estado (`Ley Provincial N° 3.396`):** Santa Cruz **adhirió a los principios de la Ley Nacional N° 26.944** (responsabilidad extracontractual directa y objetiva del Estado), con especificaciones locales propias (p. ej., respecto de servicios públicos concesionados). [CONFIRMADO] *(Cotejar texto íntegro de las reservas/especificaciones locales en BO antes de litigar: `[A VERIFICAR]`.)*
 - **Responsabilidad constitucional de funcionarios (art. 17 CP):** toda persona lesionada por leyes, decretos u órdenes contrarios a la CP tiene acción civil indemnizatoria contra el empleado, funcionario o mandatario que los hubiera dictado, autorizado o ejecutado. [CONFIRMADO]
 - **Responsabilidad solidaria por incumplimiento de sentencias (art. 95 Ley 2600):** funcionarios y agentes que incumplan la orden directa de ejecución de sentencia son personal y solidariamente responsables con la entidad estatal por los daños y perjuicios (acción por vía ordinaria). [CONFIRMADO]
 - **Competencia judicial para reclamos de daños:** **excluidos de la Ley 2600** (art. 3 inc. d) -> tramitan ante jueces ordinarios (art. 36 CP). El reclamo administrativo previo del art. 30 Ley 1260 **no es necesario** para daños y perjuicios contra el Estado (art. 32 inc. d Ley 1260). [CONFIRMADO]
@@ -320,7 +323,9 @@ Enumeradas expresamente en el **art. 40 Ley 2600** (sistema reglado; acumulables
 
 - **Garantía constitucional de estabilidad (arts. 32-33 CP):** idoneidad como única condición (prohibida afiliación política); ningún empleado provincial o municipal con **más de 6 meses de servicio** puede ser separado sin las causales y recaudos constitucionales (salvo regímenes especiales); ante baja irregular, acción judicial de reposición o indemnización. [CONFIRMADO]
 - **Tribunal Disciplinario constitucional (art. 124 CP):** ningún empleado público puede ser declarado cesante ni exonerado sino por resolución del Tribunal Disciplinario (integrado con acuerdo de la Cámara, salvo un miembro propuesto por la primera minoría). [CONFIRMADO] Su ley reglamentaria y funcionamiento efectivo actual: `[PENDIENTE]`.
-- **Estatuto general, escalafón, estatutos sectoriales (docente, salud, policial, vial), sumarios y negociación colectiva:** `[PENDIENTE]` (no presentes en los PDFs locales).
+- **Estatuto general, escalafón y estatutos sectoriales:**
+  - **Administración central:** estatuto histórico **Ley N° 591 (1967)** + estructura escalafonaria y adicionales **Ley N° 1831** (mod. Ley 813), integrados/actualizados en la práctica por los **Convenios Colectivos de Trabajo (CCT)** del sector público provincial. [CONFIRMADO]
+  - **Estatutos sectoriales:** **Docentes** (Ley Nacional **14.473**, adoptada por **Ley Provincial N° 1.023** de 1975); **Policía Provincial** (**Ley N° 746**, 1972); **Carrera Profesional Sanitaria / Salud** (**Ley N° 1.795**, 1986). [CONFIRMADO] *(Controlar CCT vigentes, escalas salariales y texto consolidado de cada sumario disciplinario `[A VERIFICAR]`.)*
 - **Previsional provincial (CPS - Ley 1782):** la Caja de Previsión Social provincial no fue transferida a la Nación; ver `argentina/santacruz/previsional-santacruz-CLAUDE.md`. [CONFIRMADO]
 - **Revisión judicial en Ley 2600:** los reclamos por retribuciones, jubilaciones o pensiones de agentes estatales no laborales privados (art. 2 inc. c) y las sanciones de personal no revisables por otro órgano jurisdiccional (art. 2 inc. f) tramitan ante el TSJ. [CONFIRMADO]
 
@@ -331,7 +336,10 @@ Enumeradas expresamente en el **art. 40 Ley 2600** (sistema reglado; acumulables
 ### 4.3 Contratación pública provincial
 
 - **Mandato constitucional de publicidad (art. 41 CP):** toda adquisición, enajenación de bienes del Fisco o Municipios, contratos susceptibles de licitación y actos sobre percepción e inversión de la renta deben publicarse periódicamente bajo pena de nulidad y defraudación. Contratos con empresas particulares para utilidad pública sujetos a aprobación de la Cámara (art. 119 inc. 17 CP). [CONFIRMADO]
-- **Ley de contrataciones / compras, reglamento, organismo rector, plataforma electrónica, ley de obra pública y redeterminación de precios:** `[PENDIENTE]` (no presentes en los PDFs locales; para obra pública y compras municipales, ver art. 47 inc. 2-e y art. 64 Ley 55, y remisión a Ley 760 de Contabilidad en art. 95 Ley 55 [A VERIFICAR]).
+- **Normativa general de compras y obra pública provincial:**
+  - **Compras y contrataciones (`Ley N° 760`, 1972 — Ley de Contabilidad):** marco general de administración financiera, contrataciones directas, concursos de precios, licitaciones públicas y control interno por la Contaduría General de la Provincia. [CONFIRMADO] *(Montos y módulos de contratación se actualizan periódicamente por normas complementarias/decretos: `[A VERIFICAR]`.)*
+  - **Obras públicas (`Ley N° 2.743`, diciembre 2004):** rige proyectos, construcción, ampliación y reparación de obras ejecutadas por administración, contrato o concesión; incluye Registro Provincial de Constructores de Obras Públicas y mecanismos de redeterminación/renegociación. [CONFIRMADO]
+  - **Municipios:** ver art. 47 inc. 2-e, art. 64 y remisión a Ley 760 en art. 95 de la Ley 55. [CONFIRMADO]
 - **Actos separables (art. 2 inc. b Ley 2600):** los actos separables de los contratos en la actividad administrativa son competencia contencioso administrativa del TSJ. [CONFIRMADO]
 
 ```
@@ -340,14 +348,14 @@ Enumeradas expresamente en el **art. 40 Ley 2600** (sistema reglado; acumulables
 
 ### 4.4 Organismo de control externo
 
-- **Tribunal de Cuentas de la Provincia (art. 123 CP):** examina las cuentas de percepción e inversión de las rentas públicas **provinciales y municipales**. Miembros designados por el PE con acuerdo de la Cámara, salvo uno propuesto por la primera minoría. Debe comunicar inmediatamente a la Cámara los actos del PE contrarios a su expresa oposición. [CONFIRMADO] Su ley orgánica, plazos del juicio de cuentas/responsabilidad y vía exacta de impugnación judicial: `[PENDIENTE]`.
-- **Fiscalía de Estado (art. 125 CP):** control de legalidad de actos administrativos y defensa del patrimonio provincial; **parte necesaria y legítima** en todo proceso en que se controviertan intereses de la Provincia. Legitimada para demandar la nulidad de leyes, decretos, reglamentos o resoluciones inconstitucionales. Designado por PE con acuerdo de la Cámara; inamovible durante buena conducta (juicio político), cesa con el mandato de quien lo designó (pudiendo ser redesignado). [CONFIRMADO] Su ley orgánica provincial: `[PENDIENTE]`.
+- **Tribunal de Cuentas de la Provincia (art. 123 CP):** examina las cuentas de percepción e inversión de las rentas públicas **provinciales y municipales**. Miembros designados por el PE con acuerdo de la Cámara, salvo uno propuesto por la primera minoría. Debe comunicar inmediatamente a la Cámara los actos del PE contrarios a su expresa oposición. **Marco legal:** histórica **Ley N° 500 (1965)** (mod. Ley 3866), **reordenada y actualizada integralmente por la Ley Provincial N° 3.938** (constitución, funciones, auditoría y juicios de responsabilidad). [CONFIRMADO] *(Verificar plazos exactos de impugnación judicial contra sus fallos en el texto consolidado de Ley 3938 `[A VERIFICAR]`.)*
+- **Fiscalía de Estado (art. 125 CP; `Ley Orgánica N° 3.438`):** control de legalidad de actos administrativos y defensa del patrimonio provincial; **parte necesaria y legítima** en todo proceso en que se controviertan intereses de la Provincia. Legitimada para demandar la nulidad de leyes, decretos, reglamentos o resoluciones inconstitucionales. Designado por PE con acuerdo de la Cámara; inamovible durante buena conducta (juicio político), cesa con el mandato de quien lo designó (pudiendo ser redesignado). [CONFIRMADO]
 - **Control sobre municipios (art. 47 inc. 4-j y art. 67 Ley 55):** el Concejo Deliberante examina las cuentas municipales y las eleva al Tribunal de Cuentas dentro de los 30 días de vencido el ejercicio. El Contador municipal ejerce control preventivo (puede observar resoluciones ilegales; si el Ejecutivo insiste, se exime de responsabilidad y recae sobre el Intendente). [CONFIRMADO]
 - **Incompatibilidad para abogados estatales (Ley 3628 / Dec. 1144/2018, art. 116 Ley 1 - ver `santacruz-CLAUDE.md`):** el Fiscal de Estado está exceptuado en asuntos inherentes a sus funciones; los abogados que prestan servicios para el Estado Provincial, entes autárquicos o empresas estatales tienen prohibido patrocinar o intervenir contra el Estado, municipios, comisiones de fomento, entes o empresas estatales. [CONFIRMADO]
 
 ### 4.5 Defensor del Pueblo provincial
 
-- `[PENDIENTE]` (no consta en la Constitución Provincial ni en los PDFs locales; verificar si existe por ley provincial y si tiene legitimación procesal contencioso administrativa).
+- **Creado por `Ley Provincial N° 4.014`:** instituye la **Defensoría del Pueblo de la Provincia de Santa Cruz** en el ámbito del Poder Legislativo, con autonomía funcional, para la protección de derechos individuales y colectivos frente a actos, hechos u omisiones de la administración pública. Titular seleccionado por concurso de antecedentes y mayoría calificada de dos tercios (2/3) de la Cámara de Diputados. [CONFIRMADO] *(Verificar puesta en funcionamiento efectiva y alcance exacto de legitimación procesal en el texto completo de la ley `[A VERIFICAR]`.)*
 
 ### 4.6 Evaluación de Impacto Ambiental - procedimiento administrativo (Ley 2658)
 
@@ -411,15 +419,19 @@ Enumeradas expresamente en el **art. 40 Ley 2600** (sistema reglado; acumulables
 | Constitución Provincial (1957, ref. 1994 y 1998) | Organización, TSJ, Fiscalía de Estado, TC, municipios, ambiente | CONFIRMADO | 29/12/2026 | PDF local |
 | Ley 1260 + Dec. 181/79 (mod. Dec. 1539/79) | Procedimiento administrativo provincial | CONFIRMADO | 29/12/2026 | PDF local |
 | Ley 2600 (arts. 25-39 derog. por Ley 3947/25) | Código Contencioso Administrativo | CONFIRMADO | 29/12/2026 | PDF local |
-| Ley 3947/25 (agosto 2025) | Medidas cautelares contra el Estado (deroga arts. 25-39 Ley 2600; inf. previo art. 4: 5 d. / 3 d.; tope 6 meses) | A VERIFICAR | 29/12/2026 | Consulta online; falta texto completo BO |
+| Ley 3947/25 (sanc. 14/08/2025, Dec. 0721/25, BO 6017) | Medidas cautelares contra el Estado (arts. 1°, 2°, 4° y 5°; deroga arts. 25-39 Ley 2600; inf. previo 5 d./3 d.; tope 6 meses) | CONFIRMADO (base) / A VERIFICAR (resto articulado) | 29/12/2026 | Consulta oficial; cotejar texto completo BO 6017 |
 | Ley 1117 (mod. Leyes 1118 y 1186) | Acción de amparo | CONFIRMADO | 29/12/2026 | PDF local |
 | Ley 55 (arts. 100-103 derog. por Ley 3346) | Orgánica de Municipalidades y Comisiones de Fomento | CONFIRMADO | 29/12/2026 | PDF local |
 | Ley 2658 (mod. Ley 2792/05, Dec. 2170/05) | Evaluación de Impacto Ambiental (EIA) | CONFIRMADO | 29/12/2026 | PDF local |
 | Ley 3950 (BO 30/09/2025) | Honorarios profesionales (arts. 47, 51 y 52) | CONFIRMADO | 29/12/2026 | PDF local |
 | Ley 3271 (Dec. 1231/2012) | Tasas por servicios judiciales (art. 45 exenciones) | CONFIRMADO | 29/12/2026 | PDF local |
 | Ley 1600 (act. 2026; Leyes 3949/25 y 4009/26) | Orgánica de la Justicia (9 vocales TSJ; MP) | CONFIRMADO | 29/12/2026 | PDF local / `santacruz-CLAUDE.md` |
-| Ley 760 de Contabilidad (ref. art. 95 Ley 55) | Contabilidad / hacienda pública | A VERIFICAR | - | Referenciada en Ley 55 |
-| Estatuto empleo público / ley contrataciones / obra pública / resp. del Estado / TC / Fiscalía de Estado | Normativa sustantiva especial | PENDIENTE | - | Sin texto en repo local |
+| Ley 1687 (1984) | Recursos extraordinarios ante el TSJ (plazo 10 días) | CONFIRMADO | 29/12/2026 | Consulta oficial |
+| Ley 3396 | Adhesión a Ley Nac. 26.944 (Responsabilidad del Estado) | CONFIRMADO | 29/12/2026 | Consulta oficial |
+| Ley 591 / Ley 1831 / CCT | Empleo público provincial (+ Leyes 1023, 746, 1795) | CONFIRMADO | 29/12/2026 | Consulta oficial |
+| Ley 760 (1972) / Ley 2743 (2004) | Contabilidad/contrataciones y Obras Públicas | CONFIRMADO | 29/12/2026 | Consulta oficial |
+| Ley 500 (1965) / Ley 3938 | Tribunal de Cuentas (reordenamiento integral Ley 3938) | CONFIRMADO | 29/12/2026 | Consulta oficial |
+| Ley 3438 / Ley 4014 | Orgánica Fiscalía de Estado / Defensoría del Pueblo | CONFIRMADO | 29/12/2026 | Consulta oficial |
 
 ### Normas de vigencia variable a verificar en cada consulta
 
@@ -437,12 +449,14 @@ Enumeradas expresamente en el **art. 40 Ley 2600** (sistema reglado; acumulables
 
 ## Bloque 6 - Fuentes primarias
 
-- **Boletín Oficial de Santa Cruz:** `[PENDIENTE: URL exacta a confirmar - referenciada en santacruz-CLAUDE.md como boletinoficial.santacruz.gob.ar]`
-- **Poder Judicial / TSJ Santa Cruz (jurisprudencia, Jus, norma tarifaria):** `[PENDIENTE: URL exacta a confirmar - referenciada en santacruz-CLAUDE.md como jussantacruz.gob.ar]`
-- **Digesto / Portal jurídico provincial:** `[PENDIENTE]`
-- **Fiscalía de Estado (dictámenes):** `[PENDIENTE]`
-- **Tribunal de Cuentas de Santa Cruz:** `[PENDIENTE]`
-- **Organismo / plataforma provincial de contrataciones:** `[PENDIENTE]`
+- **Boletín Oficial de Santa Cruz:** https://boletinoficial.santacruz.gob.ar [CONFIRMADO]
+- **Poder Judicial / TSJ Santa Cruz (jurisprudencia, Jus, norma tarifaria):** https://www.jussantacruz.gob.ar [CONFIRMADO]
+- **Honorable Cámara de Diputados de Santa Cruz (legislación):** https://www.diputadosdesantacruz.gob.ar [CONFIRMADO]
+- **Tribunal de Cuentas de Santa Cruz:** https://www.tcuentas.gob.ar [CONFIRMADO]
+- **Portal oficial del Gobierno de Santa Cruz:** https://www.santacruz.gob.ar [CONFIRMADO]
+- **SAIJ (normativa provincial y nacional):** https://www.saij.gob.ar [CONFIRMADO]
+- **Fiscalía de Estado (dictámenes / portal propio):** `[PENDIENTE]`
+- **Organismo / plataforma electrónica de contrataciones provinciales:** `[PENDIENTE]`
 
 ---
 

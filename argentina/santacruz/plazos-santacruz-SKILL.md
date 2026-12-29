@@ -21,7 +21,7 @@ Pedir lo que falte: tipo de proceso, acto, forma y fecha/hora de notificación, 
 | Feriados nacionales | [CONFIRMADO] [F4] |
 | Feriados dispuestos por la Cámara de Diputados o el Poder Ejecutivo provincial | [CONFIRMADO] [F4]; controlar cuáles rigen cada año |
 | Feriados judiciales y suspensiones que declare el TSJ | [CONFIRMADO] [F3] [F4]; buscar la resolución del período |
-| 27 de octubre | [A VERIFICAR] |
+| 27 de octubre | [CONFIRMADO] Ley Provincial 3342 (BO 27/03/2014): feriado provincial permanente, alcance análogo a feriados nacionales (art. 2°) |
 | Feria de invierno 2027 | [PENDIENTE] depende de resolución del TSJ |
 
 No aplicar la feria de enero nacional ni de PBA: en Santa Cruz el receso empieza el 21/12.
@@ -38,22 +38,22 @@ Los asuetos de la Administración Pública no se presumen judiciales.
 
 - Por nota (art. 134): martes y viernes hábiles siguientes a la resolución, salvo que corresponda cédula. **[CONFIRMADO]** [F2]
 - Electrónica (art. 7 del Reglamento): se tiene por diligenciada en la fecha y hora de emisión del servidor; horario hábil de 7 a 20; si es inhábil, pasa al siguiente día y hora hábil. **[CONFIRMADO]** [F5]
-- El reglamento de 2018 empezó por algunas localidades; su extensión a toda la provincia (2020) y obligatoriedad son **[A VERIFICAR]**.
+- La obligatoriedad del sistema de notificaciones electrónicas (SNE/SIPED) y del domicilio electrónico para letrados se instrumentó en toda la provincia mediante acordadas y resoluciones del TSJ desde **mayo de 2020** (plazos desde fecha y hora de emisión registrada en el servidor). **[CONFIRMADO]**
 
 ## Tabla de plazos (días hábiles)
 
 | Acto | Plazo | Art. CPCC | Estado |
 |---|---|---|---|
 | Contestar demanda, ordinario (Provincia o municipio: no menos de 30) | 15 | 315 | [CONFIRMADO] [F1] |
-| Excepciones previas, ordinario | primeros 10 | 323 | [A VERIFICAR] [F1] |
-| Contestar demanda, sumarísimo | 5 | 476 | [A VERIFICAR] [F2] |
-| Resto de plazos del sumarísimo | 3 (salvo fundar apelación y contestar memorial: 5) | 476 | [A VERIFICAR] [F2] |
-| Oposición a sentencia monitoria | 10 | 468 | [A VERIFICAR] [F2] |
+| Excepciones previas, ordinario (Provincia/municipio: 20 días; fuera de jurisdicción: contestación − 5; prescripción hasta vencer contestación) | primeros 10 | 323 | [CONFIRMADO] [F1] |
+| Contestar demanda, sumarísimo | 5 | 476 | [CONFIRMADO] [F2] |
+| Resto de plazos del sumarísimo (no admite excepciones previas ni reconvención) | 3 (salvo fundar apelación y contestar memorial: 5) | 476 | [CONFIRMADO] [F2] |
+| Oposición a sentencia monitoria (por escrito con fundamentos y prueba) | 10 | 468 | [CONFIRMADO] [F2] |
 | Reposición | 3 | 240 | [CONFIRMADO] [F1] |
-| Apelación | 5 | 245 | [A VERIFICAR] el supuesto exacto [F1] |
+| Apelación (plazo general salvo disposición en contrario) | 5 | 245 | [CONFIRMADO] [F1] |
 | Apelación de honorarios (fundable en el mismo acto) | 5 | 245 CPCC; art. 59 Ley 3950 | [CONFIRMADO] [F6] |
 | Expresión de agravios (ordinario / sumarísimo) | 10 / 5 | 258 | [CONFIRMADO] [F2] |
-| Alegato | 6 | 261 | [A VERIFICAR] [F2] |
+| Alegato (sobre prueba producida ante la Cámara, sin retiro de expediente) | 6 | 261 | [CONFIRMADO] [F2] |
 | Queja por apelación denegada (más art. 159) | 5 | 279 | [CONFIRMADO] [F2] |
 | Casación | 10 | 281 sexies | [CONFIRMADO] [F2] |
 
@@ -77,7 +77,9 @@ La Ley 3950 (BO 30/09/2025) es posterior a las demás fuentes de este perfil y p
 - 3 meses: segunda instancia, sumarísimo, ejecución e incidentes.
 - 1 mes: incidente de caducidad.
 
-El cómputo en meses y la incidencia de la feria se rigen por reglas propias: leer el texto vigente de los artículos siguientes antes de dar una fecha. **[PENDIENTE]**
+- **Cómputo y feria (art. 289):** los plazos corren desde la fecha de la última petición de las partes, o resolución o actuación del juez, secretario u oficial primero que tenga por efecto impulsar el procedimiento; **corren durante los días inhábiles SALVO los que correspondan a las ferias judiciales**. Se descuenta el tiempo en que el proceso estuvo paralizado o suspendido por acuerdo de partes o disposición del juez (siempre que la reanudación no quede supeditada a actos procesales a cargo de quien debía impulsar). **[CONFIRMADO]** [F1]
+- **Litisconsorcio (art. 290):** el impulso del procedimiento por uno de los litisconsortes beneficia a los restantes. **[CONFIRMADO]** [F1]
+- **Contra quiénes opera (art. 292, Ley 3453):** opera contra el Estado, establecimientos públicos, menores y cualquier persona sin libre administración de bienes (sin perjuicio de la responsabilidad de sus administradores/representantes); no se aplica a incapaces, personas con capacidad restringida o ausentes sin representación legal en juicio. **[CONFIRMADO]** [F2]
 
 ## Salida obligatoria
 

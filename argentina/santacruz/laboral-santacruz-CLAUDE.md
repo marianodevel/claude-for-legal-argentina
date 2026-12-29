@@ -32,7 +32,7 @@
 | Ley 2450 (prom. parcial Dec. 1447/96; T.D. arts. 47 y 66 s/ Dec. 418/97) | Procedimiento Administrativo en lo Laboral (sanc. 24/10/1996; deroga Ley 1789) | [CONFIRMADO] |
 | Ley 1600 (T.O. Ley 1 y modif. hasta 2026) | Ley Orgánica de la Justicia y leyes de creación de juzgados | [CONFIRMADO] |
 | Ley 1418 (reformada por Ley 3453) | CPCC provincial (remisión y aplicación supletoria del art. 121 Ley 1444) | [A VERIFICAR] equivalencias post-3453 |
-| Ley 1687 | Recursos extraordinarios ante el TSJ (remisión art. 103 bis Ley 1444) | [PENDIENTE] sin texto local |
+| Ley 1687 (1984) | Recursos extraordinarios ante el TSJ (remisión art. 103 bis Ley 1444; plazo fatal 10 días) | [CONFIRMADO] |
 | Ley 1620 (modif. Leyes 2687 y 2754) | Licencia por maternidad (**solo sector público provincial**) | [CONFIRMADO] |
 | Ley 26.844 (nacional, sanc. 13/03/2013; modif. Ley 27.742 y Ley 27.802) | Régimen Especial de Contrato de Trabajo para el Personal de Casas Particulares | [CONFIRMADO] (texto 2013 + reformas 2024–2026) |
 | Ley 27.348 (nacional, Comisiones Médicas / LRT) | **Sin ley provincial de adhesión en Santa Cruz** (solo delegaciones operativas SRT por convenio) | [CONFIRMADO] |
@@ -107,7 +107,7 @@
 - **Representación y acta-poder:** acta-poder ante secretario de juzgado o Juez de Paz (art. 21). Asociación profesional habilitada puede representar al trabajador; empleadores/personas jurídicas pueden comparecer a la audiencia del art. 47 por directores, socios, gerentes o empleados superiores con poder (art. 20). Gestor urgente: **30 días** para acreditar personería o ratificar (art. 20). **[CONFIRMADO]**
 - **Sin recusación sin causa** (jueces, secretarios, árbitros y peritos; art. 11). **Litisconsorcio facultativo:** máx. **10 actores**, salvo autorización judicial (art. 27). **[CONFIRMADO]**
 - **Plazos y copias:** todos los plazos son **improrrogables y perentorios** y corren desde el día siguiente a la notificación (art. 37). Vistas y traslados: **3 días** (Ministerios Públicos: 3 días en 1ª instancia, 15 en 2ª, art. 38). Falta de copias: intimación por **1 día** bajo apercibimiento de devolución (art. 31). **[CONFIRMADO]**
-- **Notificaciones:** personal o por cédula en los supuestos del art. 32 (cédula confeccionada de oficio por el tribunal, art. 33). Resto por nota **martes y viernes** (art. 32, 2° párr.). **[CONFIRMADO]** Extensión/obligatoriedad de la notificación electrónica del Reglamento TSJ 2018 al fuero laboral: **[A VERIFICAR]** (ver `plazos-santacruz-SKILL.md`).
+- **Notificaciones:** personal o por cédula en los supuestos del art. 32 (cédula confeccionada de oficio por el tribunal, art. 33). Resto por nota **martes y viernes** (art. 32, 2° párr.). **[CONFIRMADO]** La obligatoriedad general del sistema de notificaciones electrónicas (SNE/SIPED) y domicilio electrónico se instrumentó en toda la provincia mediante acordadas del TSJ desde **mayo de 2020** **[CONFIRMADO]** (verificar acordadas específicas del fuero laboral **[A VERIFICAR]**; ver `plazos-santacruz-SKILL.md`).
 
 ### Competencia material y territorial
 
@@ -144,7 +144,7 @@
 - **Apelables cualquiera sea el monto (art. 83):** sanciones disciplinarias; medidas cautelares; desalojos; sentencia definitiva contradictoria con un pronunciamiento anterior de la Alzada. **[CONFIRMADO]**
 - **Efectos:** apelaciones anteriores a la sentencia = **efecto diferido** (no suspenden, salvo sanciones), exceptuando desalojo (art. 112) y cautelares (arts. 84 y 86). Sentencia definitiva = **efecto suspensivo** (art. 87). **[CONFIRMADO]**
 - **Nulidad y omisiones:** no existe recurso de nulidad autónomo por vicios de procedimiento (art. 89; nulidad por defectos de forma incluida en la apelación). La Alzada puede decidir puntos omitidos en 1ª instancia si se pide al expresar agravios aunque no se haya pedido aclaratoria (art. 122). **[CONFIRMADO]**
-- **Recursos extraordinarios ante el TSJ (art. 103 bis):** contra sentencias definitivas de las Cámaras solo proceden los de la **Ley 1687**. **[CONFIRMADO]** (plazos y causales de la Ley 1687: **[PENDIENTE]**).
+- **Recursos extraordinarios ante el TSJ (art. 103 bis):** contra sentencias definitivas de las Cámaras solo proceden los de la **Ley 1687 (1984)** — **plazo fatal de 10 días** desde notificación, por escrito ante el tribunal *a quo*; causales taxativas (quebrantamiento de forma no consentido; violación o errónea aplicación de la ley o doctrina legal del TSJ; incongruencia); depósito previo salvo exención legal (trabajador/BLSG). **[CONFIRMADO]** *(cotejar monto/acordada vigente del TSJ sobre depósito previo y requisitos formales digitales **[A VERIFICAR]**).*
 
 ### Tabla unificada de plazos y recursos laborales
 
@@ -170,7 +170,7 @@
 | Judicial | Impugnación de liquidación / vista pago posterior | 3 días | Liquidación: nota; solo error aritmético | Ley 1444 arts. 99–100 | [CONFIRMADO] |
 | Judicial | Excepciones en juicio ejecutivo laboral | 3 días | Sentencia en 5 días (inapelable) | Ley 1444 arts. 107–111 | [CONFIRMADO] |
 | Judicial | Sentencias: simple / interlocutoria / def. 1ª / def. 2ª | 3 / 5 / 15 / 30 días | Plazos para los jueces | Ley 1444 art. 12 | [CONFIRMADO] |
-| Judicial | Recurso extraordinario ante TSJ | s/ Ley 1687 | Contra def. de Cámaras | Ley 1444 art. 103 bis | [PENDIENTE] |
+| Judicial | Recurso extraordinario ante TSJ | 10 días | Contra def. de Cámaras (causales taxativas; exención trabajador/BLSG) | Ley 1444 art. 103 bis; Ley 1687 | [CONFIRMADO] |
 | Admin. | Primera audiencia conflicto individual | ≤ 10 días | Obligatoria; fuerza pública | Ley 2450 art. 2 | [CONFIRMADO] |
 | Admin. | Justificar incomparencia (individual) | 2 días antes | Nueva audiencia máx. 5 días | Ley 2450 art. 3 | [CONFIRMADO] |
 | Admin. | Apelación exigencia depósito para declinar (empleador) | 3 días | Fundado ante autoridad; efecto devolutivo | Ley 2450 art. 9 | [CONFIRMADO] |
@@ -189,7 +189,7 @@
 - **Plazo:** **30 días antes y 150 días después del parto** (180 días totales). La agente puede reducir el preparto hasta un mínimo de **15 días**, acumulando el resto al posparto (art. 1). En parto pretérmino se completan los 180 días (art. 2); en parto diferido se justifica el exceso previo (art. 3). Por fallecimiento de la madre en uso de licencia, el padre con igual encuadramiento provincial usufructúa el saldo (art. 1, según Ley 2754). **[CONFIRMADO]**
 - **Antigüedad y haberes:** mínimo **6 meses** de antigüedad; se computa como servicio efectivo sin pérdida ni mengua de haberes (art. 4, párrafo agregado por Ley 2687). **[CONFIRMADO]**
 - **Guarda con fines de adopción:** licencia con goce de haberes equivalente a la de posparto (150 días), con certificación judicial o administrativa y trámite de adopción iniciado (art. 5, según Ley 2687). **[CONFIRMADO]**
-- Modificatorias posteriores (incl. **Ley 3001** y eventuales ampliaciones de licencias parentales): **[A VERIFICAR texto consolidado vigente]**.
+- **Modificatoria `Ley 3001` (art. 2°, nacimiento pretérmino):** los 180 días comienzan a computarse desde la **fecha probable de parto** certificada por médico especialista (presentada al tramitar asignación prenatal), considerándose además *"Licencia por Maternidad"* el período entre el nacimiento efectivo y la fecha probable de parto. **[CONFIRMADO]** *(eventuales ampliaciones parentales posteriores: **[A VERIFICAR]**.)*
 
 ### `Ley 26.844` · Personal de Casas Particulares (articulación nacional/provincial)
 

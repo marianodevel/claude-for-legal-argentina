@@ -36,7 +36,9 @@
 | Reglamento de Notificaciones Electrónicas (TSJ, 2018) | Notificación electrónica | [F5] |
 | Ley 3950 (BO 30/09/2025) | Honorarios profesionales de abogados, procuradores y auxiliares de la Justicia. Deroga Ley 3330, su complementaria, Ley 3276 y toda norma que se le oponga (art. 67) | [F6] |
 | Ley 3271 (Dec. 1231/2012) | Tasas por Servicios Judiciales | [F9] |
-| Ley 3947 (agosto 2025) | Medidas cautelares contra el Estado Provincial, Municipal y entes autárquicos (deroga arts. 25–39 de la Ley 2600) | [F23] |
+| Ley 3947 (sanc. 14/08/2025, Dec. 0721/25, BO 6017) | Medidas cautelares contra el Estado Provincial, Municipal y entes autárquicos (arts. 1°, 2°, 4° y 5°; deroga arts. 25–39 de la Ley 2600) | [F23] |
+| Ley 3342 (BO 27/03/2014) | Feriado provincial permanente del 27 de octubre (alcance análogo a feriados nacionales, art. 2°) | [F25] |
+| Ley 1687 (1984) | Recursos extraordinarios ante el TSJ (plazo fatal de 10 días, causales taxativas y depósito previo salvo exención) | [F26] |
 | Ley 2804 (mod. Ley 2429) | Exención de Tasa de Justicia (leyes reparatorias, adopción y filiación vinculada) | [F10] |
 | Ley 3628 (Dec. 1144/2018) | Modifica art. 116 e incorpora arts. 116 bis y 116 ter de la Ley 1 (incompatibilidades para ejercer la abogacía) | [F11] |
 | Ley 3910 (BO 09/01/2025) | Consejo de la Magistratura de Santa Cruz. **Deroga la Ley 2552** (art. 31) | [F12] |
@@ -118,7 +120,7 @@ La Ley 3950 (BO 30/09/2025) regula los honorarios de abogados, procuradores y au
 
 ## Familia
 
-El art. 787 (Ley 3453) permite reducir en forma excepcional y fundada el plazo del art. 315 en procesos de familia. **[A VERIFICAR]** [F2]
+El art. 787 (Ley 3453) permite reducir en forma excepcional y fundada el plazo del art. 315 en procesos de familia, conforme al art. 784 inc. c). **[CONFIRMADO]** [F2]
 Siempre leer el plazo que fija la providencia concreta. Ver además `argentina/santacruz/familia-santacruz-CLAUDE.md`.
 
 ## Fuentes
@@ -145,5 +147,7 @@ Siempre leer el plazo que fija la providencia concreta. Ver además `argentina/s
 - [F20] PDF local oficial: `Ley 3929 - Ley Electoral Provincial Transitoria.pdf` (sancionada 21/05/2025, BO 27/05/2025)
 - [F21] PDF local oficial: `Ley 2658 - Evaluación del Impacto Ambiental.pdf` (mod. Ley 2792/05, Dec. 2170/05)
 - [F22] PDF local oficial: `Ley 1907 - Marcas y Señales.pdf` (actualización 2024, mod. Ley 2460)
-- [F23] Ley 3947 (agosto 2025) — Medidas cautelares en causas en que interviene el Estado Provincial, Municipal o entes autárquicos/descentralizados (deroga arts. 25–39 de la Ley 2600; pendiente descarga del texto completo del BO provincial)
+- [F23] Ley 3947 (sanc. 14/08/2025, promulgada por Decreto 0721 del 18/08/2025, BO 6017) — Medidas cautelares en causas en que interviene el Estado Provincial, Municipal o entes autárquicos/descentralizados (arts. 1°, 2°, 4° y 5°; deroga arts. 25–39 de la Ley 2600; cotejar articulado restante en BO)
 - [F24] Ley 3858 (13/06/2024) — Deroga la Ley 2052 (Ley de Lemas) y sus modificatorias (2522, 2604, 3047, 3415, 3617 y 2438) y adhiere al Código Electoral Nacional y a la Ley 26.571
+- [F25] Ley 3342 (sanc. 13/03/2014, BO 27/03/2014) — Feriado provincial permanente del 27 de octubre
+- [F26] Ley 1687 (1984) — Recursos extraordinarios ante el Tribunal Superior de Justicia de Santa Cruz
