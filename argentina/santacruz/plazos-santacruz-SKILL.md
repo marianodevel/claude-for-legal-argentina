@@ -6,7 +6,7 @@ description: Computa plazos procesales civiles y comerciales de la Provincia de 
 # Skill · Plazos procesales · Santa Cruz (civil y comercial)
 
 > Reemplaza a argentina/plazos-SKILL.md en causas provinciales de Santa Cruz.
-> Etiquetas y fuentes [F1] a [F5]: ver argentina/santacruz-CLAUDE.md.
+> Etiquetas y fuentes [F1] a [F6]: ver argentina/santacruz-CLAUDE.md.
 
 ## Antes de calcular
 
@@ -51,6 +51,7 @@ Los asuetos de la Administración Pública no se presumen judiciales.
 | Oposición a sentencia monitoria | 10 | 468 | [A VERIFICAR] [F2] |
 | Reposición | 3 | 240 | [CONFIRMADO] [F1] |
 | Apelación | 5 | 245 | [A VERIFICAR] el supuesto exacto [F1] |
+| Apelación de honorarios (fundable en el mismo acto) | 5 | 245 CPCC; art. 59 Ley 3950 | [CONFIRMADO] [F6] |
 | Expresión de agravios (ordinario / sumarísimo) | 10 / 5 | 258 | [CONFIRMADO] [F2] |
 | Alegato | 6 | 261 | [A VERIFICAR] [F2] |
 | Queja por apelación denegada (más art. 159) | 5 | 279 | [CONFIRMADO] [F2] |
@@ -59,6 +60,16 @@ Los asuetos de la Administración Pública no se presumen judiciales.
 Los artículos con fuente [F1] se toman del texto anterior a la reforma: no figuran entre los modificados en la parte relevada de la Ley 3453, pero conviene cotejarlos.
 
 El juez o la ley especial pueden fijar otro plazo: prevalece el de la providencia o la norma especial.
+
+## Honorarios (Ley 3950) **[CONFIRMADO]** [F6]
+
+La Ley 3950 (BO 30/09/2025) es posterior a las demás fuentes de este perfil y prevalece ante conflicto con una norma anterior sobre honorarios; deroga la Ley 3330, su complementaria, la Ley 3276 y toda norma que se le oponga (art. 67).
+
+- **Apelación de honorarios:** 5 días, pudiendo fundarse en el acto de interposición; rige el art. 245 del CPCC y la Cámara debe resolver en 30 días (art. 59).
+- **Traslado de la estimación de honorarios:** 5 días (art. 56).
+- **Regulación de honorarios extrajudiciales:** traslado de 5 días (art. 58).
+- **Pago de honorarios regulados judicialmente:** 10 días desde que queda firme la resolución regulatoria (art. 57).
+- **Reclamo al cliente si no paga el condenado en costas:** luego de 30 días corridos del incumplimiento y con notificación (art. 60).
 
 ## Caducidad de instancia (art. 288) [CONFIRMADO] [F2]
 
