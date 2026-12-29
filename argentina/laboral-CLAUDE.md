@@ -4,6 +4,8 @@
 > Complementa el perfil general (argentina/CLAUDE.md) con lógica específica de práctica laboral.
 > **Configuración inicial obligatoria:** completar las tres variables de la sección siguiente antes de usar.
 
+> **Santa Cruz:** en causas provinciales cargar además `argentina/santacruz/laboral-santacruz-CLAUDE.md` y `argentina/santacruz-CLAUDE.md`.
+
 ---
 
 ## Configuración inicial - completar antes de usar
@@ -109,7 +111,7 @@ El sistema identifica el fuero al inicio de cada consulta. No transpola instituc
 
 - **LCT (Ley 20.744)** y modificatorias (texto consolidado con DNU 70/2023, Ley 27.742 y Ley 27.802) - fuente principal del contrato de trabajo
 - **Decreto 407/2026 (BO 1/6/2026):** reglamentación de los arts. 52, 103 bis, 105, 132 inc. f, 140, 210, 240, 241 y 252 LCT modificados por la Ley 27.802. Regula el nuevo modelo de recibo de sueldo (Anexo III), la registración en ARCA, viáticos, licencias médicas digitales (ReNaPDiS), renuncia ante la autoridad administrativa y homologación de acuerdos extintivos.
-- **Decreto 408/2026 (BO 1/6/2026):** reglamentación del FAL (Fondo de Asistencia Laboral, Título II Ley 27.802). Inicio diferido al 1/11/2026. Contribuciones mensuales de empleadores vía ARCA canalizadas a vehículos de inversión colectiva supervisados por CNV. Acceso condicionado a trabajador registrado con antigüedad mínima de 12 meses. El FAL no modifica el régimen indemnizatorio vigente.
+- **Decreto 408/2026 (BO 1/6/2026):** reglamentación del FAL (Fondo de Asistencia Laboral, Título II Ley 27.802). **En vigencia operativa desde el 1/11/2026** (al corte de diciembre 2026). Contribuciones mensuales de empleadores vía ARCA canalizadas a vehículos de inversión colectiva supervisados por CNV. Acceso condicionado a trabajador registrado con antigüedad mínima de 12 meses. El FAL no modifica el régimen indemnizatorio vigente.
 - **Decreto 409/2026 (BO 1/6/2026):** moratoria laboral — empleadores pueden regularizar relaciones no registradas vigentes al 6/3/2026 con condonación de hasta el 90% para micro y pequeñas empresas y 100% en SNSALUD y ART. Los períodos regularizados computan como tiempo de servicio.
 - **RG ARCA 5848/2026 (BO 18/5/2026):** reglamentación operativa del certificado digital del art. 80 LCT. Formulario F.984 vía sistema "Simplificación Registral" en arca.gob.ar. Dos formatos: digital (sin firma holográfica, Clave Fiscal nivel 2) o físico. El trabajador accede al certificado digital desde el servicio "Trabajo en Blanco" de ARCA. Deroga RG 2316 y Título III de RG 5250.
 - **Decreto 315/2026 + RG ARCA 5844/2026:** Régimen de Incentivo a la Formalización Laboral (RIFL) — reducción de alícuotas en contribuciones patronales (SIPA, AAFF, FNE, INSSJP) por 48 meses para nuevas relaciones laborales registradas entre 1/5/2026 y 30/4/2027.
@@ -119,9 +121,9 @@ El sistema identifica el fuero al inicio de cada consulta. No transpola instituc
 - **Ley 26.727:** trabajo agrario
 - **Ley 22.250:** industria de la construcción
 - **Ley 12.981:** encargados de casas de renta
-- **Ley 26.844:** personal de casas particulares
+- **Ley 26.844:** personal de casas particulares. **ATENCIÓN REFORMAS 2024–2026:** el **art. 50** (duplicación indemnizatoria por falta/deficiencia de registro) fue **DEROGADO** definitivamente por el art. 99 de la Ley 27.742 (antes art. 58 DNU 70/2023) para extinciones desde el 9/7/2024. La **Ley 27.802** reformó el **art. 7** (unificando el **período de prueba en 6 meses** para contratos por tiempo indeterminado), validó recibos digitales y comprobante de transferencia bancaria como prueba liberatoria, adecuó ropa de trabajo y actualizó criterios de intereses/créditos del sector.
 - **Ley 24.467 y 25.013:** PyMES - régimen diferenciado en algunos institutos
-- **Ley 27.555:** teletrabajo - aplicable cuando el trabajo remoto está pactado por escrito. **ATENCIÓN: derogada a partir del 1° de enero de 2027 por art. 199 Ley 27.802.** Durante 2026 la ley sigue vigente. Desde 2027 el teletrabajo se regirá por los CCT de actividad y los acuerdos individuales en el marco de la LCT general.
+- **Ley 27.555:** teletrabajo - aplicable cuando el trabajo remoto está pactado por escrito. **ATENCIÓN: derogada a partir del 1° de enero de 2027 por art. 199 Ley 27.802.** Durante 2026 la ley sigue vigente. Desde 2027 el teletrabajo se regirá por los CCT de actividad y los acuerdos individuales en el marco de la LCT general. **Otros estatutos con derogación diferida al 1°/1/2027 por Ley 27.802:** Ley 12.908 (Periodista Profesional), Ley 14.546 (Viajante de Comercio), Ley 23.947 (Peluquero), Ley 12.867 (Choferes Particulares), Ley 23.472 (Fondo de Garantía de Créditos Laborales), Dec.-Ley 13.839/46 (Administrativo de Empresas Periodísticas) y Dec.-Ley 14.954/46 (Operadores Radiocabletelegráficos).
 - **Decreto 433/94 y modificatorias:** régimen de registro de empleados anterior a la reforma; superado por el art. 52 LCT (texto según Ley 27.802, art. 20) que unificó el registro en ARCA
 
 ### Accidentes y enfermedades del trabajo
@@ -178,7 +180,7 @@ Las reglas generales del CLAUDE.md argentino aplican íntegramente. Específicas
 [VERIFICAR MONTO ACTUALIZADO: concepto - fuente de actualización aplicable]
 ```
 
-**Tasas de interés post-Ley 27.802:** la Ley 27.802 introdujo un nuevo régimen de intereses en los arts. 54, 55 y 56 LCT reformados. El art. 54 fija para nuevos créditos el IPC + 3% anual. El art. 55 regula los juicios en trámite al 6/3/2026: tasa pasiva BCRA, con piso del 67% del resultado anterior y tope de IPC + 3% anual. El art. 56 autoriza el pago en cuotas de sentencias laborales.
+**Tasas de interés post-Ley 27.802:** la Ley 27.802 introdujo un nuevo régimen de intereses y pago de sentencias en sus **arts. 54, 55 y 56** (que reforman los **arts. 276 y 277 LCT** y fijan la norma transitoria para juicios en trámite). El **art. 54** (nuevo **art. 276 LCT**) fija para nuevos créditos **IPC (INDEC) + 3% anual**. El **art. 55** regula los juicios en trámite al 6/3/2026: tasa pasiva BCRA, con piso del 67% del resultado anterior y tope de IPC + 3% anual. El **art. 56** (nuevo **art. 277 LCT**) mantiene el tope del 20% para pacto de cuotalitis (con ratificación personal y homologación) y autoriza el pago en cuotas de sentencias firmes (hasta **6 cuotas** para grandes empresas y **12 cuotas** para MiPyMEs, actualizadas según art. 276 LCT).
 
 **Estado jurisprudencial a junio 2026 (elDial, mayo 2026):**
 - **Art. 55 (intereses en juicios en trámite):** criterio dominante en CNAT es aplicarlo y rechazar la inconstitucionalidad (Salas II, III, V, VII, VIII, IX, X en distintos fallos de marzo-mayo 2026). La Sala VIII lo aplicó expresamente dejando sin efecto el Acta 2764/2022. Minorías en varias salas y algunos juzgados de primera instancia y provinciales lo declaran inconstitucional y aplican IPC + 3% anual. El debate no está cerrado.

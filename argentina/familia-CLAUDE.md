@@ -4,6 +4,8 @@
 > Complementa el perfil general (argentina/CLAUDE.md) con lógica específica de práctica de familia.
 > **Configuración inicial obligatoria:** completar las variables de la sección siguiente antes de usar.
 
+> **Santa Cruz:** en causas provinciales cargar además `argentina/santacruz/familia-santacruz-CLAUDE.md` y `argentina/santacruz-CLAUDE.md`.
+
 ---
 
 ## Configuración inicial - completar antes de usar

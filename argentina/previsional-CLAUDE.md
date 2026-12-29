@@ -4,6 +4,8 @@
 > Complementa el perfil general (argentina/CLAUDE.md) con lógica específica de práctica previsional y de seguridad social.
 > **Configuración inicial obligatoria:** completar las variables de la sección siguiente antes de usar.
 
+> **Santa Cruz (CPS):** para beneficios de la Caja de Previsión Social provincial (Ley 1782) cargar `argentina/santacruz/previsional-santacruz-CLAUDE.md`, no el régimen ANSES.
+
 ---
 
 ## Configuración inicial - completar antes de usar
