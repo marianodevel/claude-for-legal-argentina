@@ -18,3 +18,7 @@ Si existe `argentina/legal.local.md`, leelo también para aplicar la configuraci
 ## Instrucciones
 
 Si la causa es provincial de Santa Cruz, **detené esta skill y usá `ar-plazos-santacruz`** (`argentina/santacruz/plazos-santacruz-SKILL.md`). En los demás casos, exigí la fecha de notificación efectiva y seguí `argentina/plazos-SKILL.md`.
+
+## Expediente de la causa (si existe)
+
+Si el usuario aporta una ruta de expediente o existe `_dossier/00_FICHA_CAUSA.md` en la carpeta del caso, leé el dossier primero (o ejecutá `ar-ingesta-expediente` / `argentina/ingesta-expediente-SKILL.md` si solo hay archivos crudos) y citá siempre fojas, archivo y fecha verificados. Nunca copies expedientes ni `_dossier/` dentro del repositorio.

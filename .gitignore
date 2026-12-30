@@ -9,3 +9,6 @@ instaladores/_update.log
 argentina/legal.local.md
 .agents/mcp_config.json
 opencode.local.json
+expedientes/
+casos/
+_dossier/

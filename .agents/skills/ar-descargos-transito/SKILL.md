@@ -20,3 +20,7 @@ Si existe `argentina/legal.local.md`, leelo también para aplicar la configuraci
 ## Instrucciones
 
 Seguí `argentina/transito/descargos/descargos-SKILL.md` verificando la ley provincial de adhesión/faltas y la competencia del juzgado de faltas antes de invocar prescripción o defensa a distancia.
+
+## Expediente de la causa (si existe)
+
+Si el usuario aporta una ruta de expediente o existe `_dossier/00_FICHA_CAUSA.md` en la carpeta del caso, leé el dossier primero (o ejecutá `ar-ingesta-expediente` / `argentina/ingesta-expediente-SKILL.md` si solo hay archivos crudos) y citá siempre fojas, archivo y fecha verificados. Nunca copies expedientes ni `_dossier/` dentro del repositorio.

@@ -20,3 +20,7 @@ Si existe `argentina/legal.local.md`, leelo también para aplicar la configuraci
 ## Instrucciones
 
 Si la causa tramita en Santa Cruz, leé además `argentina/santacruz-CLAUDE.md` (CPCC Ley 1418/3453, Ley 3950 y Ley 3271). No inventes fallos ni montos sin fuente.
+
+## Expediente de la causa (si existe)
+
+Si el usuario aporta una ruta de expediente o existe `_dossier/00_FICHA_CAUSA.md` en la carpeta del caso, leé el dossier primero (o ejecutá `ar-ingesta-expediente` / `argentina/ingesta-expediente-SKILL.md` si solo hay archivos crudos) y citá siempre fojas, archivo y fecha verificados. Nunca copies expedientes ni `_dossier/` dentro del repositorio.

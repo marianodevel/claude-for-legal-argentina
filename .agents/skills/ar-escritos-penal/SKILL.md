@@ -20,3 +20,7 @@ Si existe `argentina/legal.local.md`, leelo también para aplicar la configuraci
 ## Instrucciones
 
 Si la causa tramita en Santa Cruz, aplicá `argentina/santacruz/penal-santacruz-CLAUDE.md` (CPP Ley 2424 act. 2025, Ley 3125 de Faltas, Ley 2378 y Ley 3950 art. 36). No extrapoles CPPN, CPPF ni CPPBA.
+
+## Expediente de la causa (si existe)
+
+Si el usuario aporta una ruta de expediente o existe `_dossier/00_FICHA_CAUSA.md` en la carpeta del caso, leé el dossier primero (o ejecutá `ar-ingesta-expediente` / `argentina/ingesta-expediente-SKILL.md` si solo hay archivos crudos) y citá siempre fojas, archivo y fecha verificados. Nunca copies expedientes ni `_dossier/` dentro del repositorio.

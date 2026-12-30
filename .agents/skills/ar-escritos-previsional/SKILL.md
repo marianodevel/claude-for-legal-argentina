@@ -20,3 +20,7 @@ Si existe `argentina/legal.local.md`, leelo también para aplicar la configuraci
 ## Instrucciones
 
 Primer filtro obligatorio: determiná si el beneficio corresponde a **ANSES** (fuero federal, `argentina/previsional-CLAUDE.md`) o a la **CPS de Santa Cruz** (Ley 1782, `argentina/santacruz/previsional-santacruz-CLAUDE.md`, TSJ en instancia única Ley 2600).
+
+## Expediente de la causa (si existe)
+
+Si el usuario aporta una ruta de expediente o existe `_dossier/00_FICHA_CAUSA.md` en la carpeta del caso, leé el dossier primero (o ejecutá `ar-ingesta-expediente` / `argentina/ingesta-expediente-SKILL.md` si solo hay archivos crudos) y citá siempre fojas, archivo y fecha verificados. Nunca copies expedientes ni `_dossier/` dentro del repositorio.
