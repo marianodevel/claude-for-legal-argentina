@@ -18,11 +18,12 @@
 ```
 NOMBRE_ESTUDIO:
 MATRICULA_TITULAR:        # CPACF / colegio provincial
-COLEGIO:                  # CPACF | CALZ | CAMdP | CAR | otro
+COLEGIO:                  # CPACF | CPASC (Santa Cruz) | CALZ | CAMdP | CAR | otro
 DOMICILIO_CONSTITUIDO:
+DOMICILIO_ELECTRONICO:
 CUIT_ESTUDIO:
 SISTEMA_GESTION:          # Lexis | Estudio | Aqua | Manual | otro
-SISTEMA_PRESENTACION:     # Lex100 | Augusta | MEJ | SCBA online | otro
+SISTEMA_PRESENTACION:     # Lex100 | Augusta | MEJ | SCBA online | SNE / SIPED (Santa Cruz) | otro
 ```
 
 ---
@@ -30,9 +31,11 @@ SISTEMA_PRESENTACION:     # Lex100 | Augusta | MEJ | SCBA online | otro
 ## Práctica general
 
 ```
-JURISDICCION_HABITUAL:    # CABA | PBA | Federal | mixta
-FUERO_HABITUAL:           # Civil | Comercial | Laboral | Penal | Contencioso | Familia | otro
+JURISDICCION_HABITUAL:    # Santa Cruz | CABA | PBA | Federal | mixta
+FUERO_HABITUAL:           # Civil | Comercial | Laboral | Penal | Contencioso | Familia | Previsional | otro
+CIRCUNSCRIPCION_SC:       # (solo Santa Cruz) Primera (Río Gallegos, San Julián, Río Turbio, El Calafate, Piedra Buena) | Segunda (Caleta Olivia, Puerto Deseado, Pico Truncado, Las Heras) | ambas
 DEPARTAMENTO_JUDICIAL:    # (solo PBA) Morón | San Isidro | La Plata | Lomas | Mar del Plata | otro
+AREAS_PRACTICA:           # áreas de mayor volumen, en orden de prioridad
 ```
 
 ---
@@ -40,11 +43,11 @@ DEPARTAMENTO_JUDICIAL:    # (solo PBA) Morón | San Isidro | La Plata | Lomas | 
 ## Civil y comercial
 
 ```
-FUERO_CIVIL:              # Nacional Civil | Nacional Comercial | Civil y Comercial PBA | otro
+FUERO_CIVIL:              # Civil, Comercial, Laboral y de Minería Santa Cruz (Ley 1418/3453) | Nacional Civil | Nacional Comercial | Civil y Comercial PBA | otro
 DEPARTAMENTO_CIVIL:       # (PBA) departamento judicial habitual
 TASA_INTERES_HABITUAL:    # tasa activa BNA | tasa pasiva BCRA | tasa mix | según fuero
 FORMULA_DANOS:            # Méndez | Vuoto | otra | según fuero
-NOTIFICACION_HABITUAL:    # cédula papel | cédula electrónica (NEF) | domicilio electrónico
+NOTIFICACION_HABITUAL:    # SNE / SIPED | cédula papel | cédula electrónica (NEF) | domicilio electrónico
 ```
 
 ---
@@ -52,11 +55,12 @@ NOTIFICACION_HABITUAL:    # cédula papel | cédula electrónica (NEF) | domicil
 ## Laboral
 
 ```
-FUERO_LABORAL:            # CNAT | Tribunal del Trabajo PBA | Juzgado de Paz | otro
+FUERO_LABORAL:            # Multifuero SC (Ley 1444 / Ministerio de Trabajo SC Ley 2450) | CNAT | Tribunal del Trabajo PBA | Juzgado de Paz | otro
+ROL_LABORAL:              # trabajador | empleador | ambos
 SALA_HABITUAL_CNAT:       # A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | sin preferencia
 DEPARTAMENTO_LABORAL:     # (PBA) departamento judicial habitual
 CCT_HABITUAL:             # número y actividad del CCT que más usás
-TASA_LABORAL:             # tasa activa BNA | tasa CNAT | según sala
+TASA_LABORAL:             # IPC + 3% (art. 276 LCT s/ Ley 27.802) | tasa art. 55 Ley 27.802 | según fuero
 INDEMNIZACION_TOPE:       # actualizar con el tope vigente art. 245 LCT al momento de uso
 ```
 
@@ -65,8 +69,8 @@ INDEMNIZACION_TOPE:       # actualizar con el tope vigente art. 245 LCT al momen
 ## Penal
 
 ```
-FUERO_PENAL:              # Nacional Criminal y Correccional | Federal | CABA | PBA | otro
-CODIGO_PROCESAL:          # CPPN (Ley 23.984) | CPPF (Ley 27.063) | CPPCABA | CPPBA | otro
+FUERO_PENAL:              # Santa Cruz (Juzgados de Instrucción / Cámaras en lo Criminal / Juez de Recursos) | Nacional Criminal y Correccional | Federal | CABA | PBA | otro
+CODIGO_PROCESAL:          # CPP Santa Cruz (Ley 2424 act. 2025) | CPPN (Ley 23.984) | CPPF (Ley 27.063) | CPPCABA | CPPBA | otro
 DEPARTAMENTO_PENAL:       # (PBA) departamento judicial habitual
 ROL_HABITUAL:             # defensa | querella | ambos
 ETAPA_HABITUAL:           # instrucción | juicio oral | casación | todas
@@ -78,7 +82,7 @@ FLAGRANCIA:               # sí | no  (si usás el proceso de flagrancia Ley 27.
 ## Familia
 
 ```
-FUERO_FAMILIA:            # Nacional Civil (juzgados de familia) | Tribunal de Familia PBA | Juzgado de Paz | otro
+FUERO_FAMILIA:            # Juzgado de Familia / Multifuero Santa Cruz (Ley 1418/3453, Ley 2466) | Nacional Civil (juzgados de familia) | Tribunal de Familia PBA | Juzgado de Paz | otro
 DEPARTAMENTO_FAMILIA:     # (PBA) departamento judicial habitual
 REGIMEN_PATRIMONIAL:      # comunidad | separación | ambos  (régimen que más trabajás)
 CUOTA_ALIMENTARIA_REF:    # porcentaje o monto de referencia habitual para alimentos
@@ -86,14 +90,24 @@ CUOTA_ALIMENTARIA_REF:    # porcentaje o monto de referencia habitual para alime
 
 ---
 
+## Previsional
+
+```
+CAJA_PREVISIONAL:         # ANSES (Ley 24.241 / Federal) | CPS Santa Cruz (Ley 1782) | mixta
+FUERO_PREVISIONAL:        # Federal Seguridad Social | TSJ Santa Cruz (instancia única Ley 2600)
+```
+
+---
+
 ## Administrativo
 
 ```
-FUERO_ADMINISTRATIVO:     # CNACAF | CAyT CABA | Contencioso Administrativo PBA | Federal otro | mixto
+FUERO_ADMINISTRATIVO:     # TSJ Santa Cruz (instancia única Ley 2600) | CNACAF | CAyT CABA | Contencioso Administrativo PBA | Federal otro | mixto
 CAMARA_HABITUAL:          # (CNACAF) Sala I | II | III | IV | V | sin preferencia
 ORGANISMO_HABITUAL:       # AFIP/ARCA | ANSES | ministerio | ente regulador | otro
-VIA_AGOTAMIENTO:          # LNPA (Ley 19.549) | LPACBA (Ley 6.017) | CPCA PBA | otro
-PLAZO_CADUCIDAD_REF:      # art. 25 LNPA (90 días hábiles) | plazo especial aplicable
+ORGANISMO_CONTRALOR_HABITUAL: # Fiscalía de Estado | Tribunal de Cuentas | CPS | Subsec. Medio Ambiente | Municipalidades | AFIP/ARCA | otro
+VIA_AGOTAMIENTO:          # Ley 1260 + Dec. 181/79 y Ley 2600 (Santa Cruz) | LNPA (Ley 19.549) | LPACBA (Dec. 1510/97) | CPCA PBA | otro
+PLAZO_CADUCIDAD_REF:      # art. 25 LNPA (180 días hábiles judiciales post-Ley 27.742) | arts. 23/47 Ley 2600 SC (90 días) | plazo especial aplicable
 ```
 
 ---
