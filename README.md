@@ -250,15 +250,20 @@ Todo output del sistema es un borrador. No sabe qué pasó en la negociación, n
 
 ## Licencia
 
-Este repositorio es un fork de [claude-for-legal](https://github.com/anthropics/claude-for-legal) de Anthropic, Inc.
+Este repositorio es un fork en **tres capas de licencia**, respetando íntegramente las licencias preexistentes:
 
-El código base del upstream permanece bajo la **Apache License, Version 2.0** — ver [LICENSE](LICENSE).
+1. **Upstream (`anthropics/claude-for-legal`, Anthropic, Inc.):** permanece bajo la **Apache License, Version 2.0** — ver [LICENSE](LICENSE).
+2. **Adaptación argentina original (`Probanza-ar/claude-for-legal-argentina`, Cristian Aboitiz):** permanece bajo su **licencia dual** (uso no comercial libre con atribución; uso comercial requiere autorización previa) — ver [LICENSE-FORK.md](LICENSE-FORK.md).
 
-El contenido original desarrollado en este fork (skills argentinas, perfiles de área, prompts de configuración y adaptaciones al derecho argentino, identificados en [LICENSE-FORK.md](LICENSE-FORK.md)) es obra de autoría propia:
+   **Copyright (c) 2024-2025 Cristian Aboitiz. Todos los derechos reservados.**
 
-**Copyright (c) 2024-2025 Cristian Aboitiz. Todos los derechos reservados.**
+   > "Basado en contribuciones originales de Cristian Aboitiz (github.com/Probanza-ar), publicadas bajo licencia dual. El codigo base proviene de claude-for-legal (Anthropic, Inc.), licenciado bajo Apache 2.0."
 
-Se publica bajo licencia dual: uso no comercial libre con atribución; uso comercial requiere autorización previa. Ver términos completos en [LICENSE-FORK.md](LICENSE-FORK.md).
+3. **Ampliación provincial de Santa Cruz, ingesta de expedientes y capa multi-agente (Mariano Bustos · `@marianodevel`):** licenciada con copyleft débil — ver detalle completo de archivos cubiertos en [LICENSE-SANTACRUZ.md](LICENSE-SANTACRUZ.md):
+   - **CC BY-SA 4.0** para los perfiles jurídicos, skills y documentación originales (`argentina/santacruz-CLAUDE.md`, `argentina/santacruz/*`, `argentina/ingesta-expediente-SKILL.md`, `MULTIAGENT.md` y partes originales de `administrativo-SANTACRUZ-CLAUDE.md`).
+   - **MPL-2.0** para los scripts, configuraciones y capa multi-agente (`AGENTS.md`, `argentina/AGENTS.md`, `opencode.json`, `.agents/*`, `.opencode/*`, `scripts/*`).
+
+   **Copyright (c) 2026 Mariano Bustos.** *(El uso comercial del repositorio completo continúa sujeto a [LICENSE-FORK.md](LICENSE-FORK.md) respecto de los archivos de `Probanza-ar`.)*
 
 ---
 
