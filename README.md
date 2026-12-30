@@ -265,4 +265,4 @@ Se publica bajo licencia dual: uso no comercial libre con atribución; uso comer
 ## Autoría y mantenimiento
 
 - **Autor original de la adaptación argentina:** Dr. Cristian Aboitiz · [@abogadoaboitiz](https://x.com/abogadoaboitiz) · Abogado (CPACF), CABA y GBA.
-- **Ampliación provincial de Santa Cruz, integración normativa ministerial y adaptación multi-agente (Antigravity, OpenCode, Codex CLI, Cursor, Gemini CLI):** **Mariano** · [@marianodevel](https://github.com/marianodevel) (diciembre 2026).
+- **Ampliación provincial de Santa Cruz, integración normativa ministerial y adaptación multi-agente (Antigravity, OpenCode, Codex CLI, Cursor, Gemini CLI):** **Mariano Bustos** · [@marianodevel](https://github.com/marianodevel) (diciembre 2026).
