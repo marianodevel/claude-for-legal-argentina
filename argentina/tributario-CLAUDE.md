@@ -1,6 +1,8 @@
 # Perfil de práctica - Derecho tributario argentino
  
 Archivo de configuración para el sistema claude-for-legal. Complementa el perfil general (argentina/CLAUDE.md) con lógica específica de práctica tributaria nacional, provincial y municipal.
+
+> **Provincia de Santa Cruz:** para tributos provinciales, ASIP (Código Fiscal Ley 3486/3934, Ley Impositiva 3485, adhesión RIGI Ley 3912, promoción industrial Ley 4011/2026), cargar además `argentina/santacruz/tributario-santacruz-CLAUDE.md` y `argentina/santacruz-CLAUDE.md`.
  
 ---
  

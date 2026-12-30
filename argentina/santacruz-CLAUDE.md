@@ -23,6 +23,10 @@
 | Derecho penal y contravencional | `argentina/santacruz/penal-santacruz-CLAUDE.md` | Ley 2424 (act. 2025), Ley 3125, Ley 2378 |
 | Derecho previsional (CPS provincial) | `argentina/santacruz/previsional-santacruz-CLAUDE.md` | Ley 1782 (CPS no transferida), Ley 1260, Ley 2600 |
 | Derecho de familia y violencia familiar | `argentina/santacruz/familia-santacruz-CLAUDE.md` | Ley 2466, Ley 2786 + Dec. 2164, Ley 1418 |
+| Derecho tributario provincial (ASIP) | `argentina/santacruz/tributario-santacruz-CLAUDE.md` | Ley 3486/3934 (Código Fiscal), Ley 3485 (Impositiva), Ley 3470 (ASIP), RIGI Ley 3912, Leyes 3996 y 4011/2026 |
+| Energía, minería, aguas, ambiente y CAP | `argentina/santacruz/energia-mineria-ambiente-santacruz-CLAUDE.md` | Ley 3854 (EnerMin), Ley 990 (Minería), Ley 3751/Dec. 1494/22, Ley 1451 (Aguas), Leyes 2567/3123, Ley 3466/2373/3798 (CAP) |
+| Educación provincial (CPE) | `argentina/santacruz/educacion-santacruz-CLAUDE.md` | Decretos 1609/69, 813/78, 834/13, 280/17, 595/17; Resoluciones 2024–2026 y Acuerdos CPE 2023–2026 |
+| Obra social provincial (CSS) | `argentina/santacruz/salud-obra-social-santacruz-CLAUDE.md` | Ley 3677 (deroga Ley 364), Dec. 0252/20 mod. Dec. 0379/22, amparo Ley 1117 y cautelares Ley 3947/2025 |
 
 **Alcance de las secciones civiles de este archivo:** proceso civil y comercial provincial. Ante una consulta de laboral, penal, contencioso administrativo (Ley 2600), amparo, previsional (CPS) o familia especial, cargar el perfil específico de la tabla y no extrapolar plazos entre fueros ni con el fuero federal.
 

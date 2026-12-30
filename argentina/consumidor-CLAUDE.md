@@ -4,6 +4,8 @@
 > Complementa el perfil general (argentina/CLAUDE.md) con lógica específica de práctica en derecho del consumidor, con foco en relaciones de consumo de servicios de salud (medicina prepaga y obras sociales como relación de consumo), servicios públicos domiciliarios y sobreendeudamiento.
 > **Configuración inicial obligatoria:** completar las variables de la sección siguiente antes de usar.
 
+> **Provincia de Santa Cruz (Obra Social Provincial CSS):** la Caja de Servicios Sociales es un ente autárquico provincial (Ley 3677), no una prepaga (Ley 26.682) ni obra social sindical nacional (Ley 23.660); para afiliaciones, cobertura y amparos de salud contra la CSS cargar `argentina/santacruz/salud-obra-social-santacruz-CLAUDE.md` y `argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md` (Ley 1117 y cautelares Ley 3947/2025).
+
 ---
 
 ## Configuración inicial - completar antes de usar

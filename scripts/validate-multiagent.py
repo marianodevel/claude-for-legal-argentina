@@ -120,7 +120,7 @@ def main() -> int:
         print(f"[OK] Skills upstream activas en .agents/skills.json: {upstream_count} (total sin colisiones: {len(active_names)})")
 
     # 4. OpenCode commands & agents
-    for sub, expected_min in ((".opencode/commands", 12), (".opencode/agents", 3)):
+    for sub, expected_min in ((".opencode/commands", 13), (".opencode/agents", 3)):
         d = ROOT / sub
         if not d.is_dir():
             err(f"Falta directorio {sub}")

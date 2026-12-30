@@ -2,7 +2,7 @@
 
 **Sistema de perfiles jurídicos, skills y agentes de IA para práctica legal argentina**, con cobertura nacional actualizada a 2026 y una suite provincial profunda de la **Provincia de Santa Cruz**. Funciona de forma nativa en **Antigravity, OpenCode, Claude Code, Claude.ai Projects / Cowork, Codex CLI, Cursor y Gemini CLI**.
 
-Incluye derecho nacional/federal (`CCCN`, `LCT` actualizada a **Ley 27.802**, `LDC`, `LGS`, `CPCCN`, `CPCCBA`, `LNPA`), 18 perfiles provinciales de derecho administrativo y perfiles especializados de **Santa Cruz** (civil y comercial, plazos, administrativo/contencioso, contrataciones y obra pública, empleo público y sumarios, laboral, penal/contravencional, previsional CPS y familia).
+Incluye derecho nacional/federal (`CCCN`, `LCT` actualizada a **Ley 27.802**, `LDC`, `LGS`, `CPCCN`, `CPCCBA`, `LNPA`), 18 perfiles provinciales de derecho administrativo y **13 perfiles especializados de Santa Cruz** (civil y comercial, plazos, administrativo/contencioso, contrataciones y obra pública, empleo público y sumarios, tributario ASIP, energía/minería/aguas/ambiente/CAP, educación CPE, obra social CSS, laboral, penal/contravencional, previsional CPS y familia).
 
 > **Principio de diseño:** cero invención de fallos, artículos o vigencias. Cada dato normativo lleva etiqueta explícita de certeza (`[CONFIRMADO]`, `[A VERIFICAR]`, `[PENDIENTE]`), y cada vacío probatorio o plazo fatal emite un marcador visible.
 
@@ -12,8 +12,8 @@ Incluye derecho nacional/federal (`CCCN`, `LCT` actualizada a **Ley 27.802**, `L
 
 | Agente | Instrucciones | Skills / comandos | Estado |
 |---|---|---|---|
-| **Antigravity** | `AGENTS.md` + `argentina/AGENTS.md` | 12 skills `ar-*` en `.agents/skills/` + 118 skills upstream sin colisiones en `.agents/skills.json` | Nativo |
-| **OpenCode** | `opencode.json` → `AGENTS.md`, `argentina/AGENTS.md` | 12 skills `ar-*` + 12 comandos slash (`.opencode/commands/`) + 3 agentes (`.opencode/agents/`) | Nativo |
+| **Antigravity** | `AGENTS.md` + `argentina/AGENTS.md` | 13 skills `ar-*` en `.agents/skills/` + 118 skills upstream sin colisiones en `.agents/skills.json` | Nativo |
+| **OpenCode** | `opencode.json` → `AGENTS.md`, `argentina/AGENTS.md` | 13 skills `ar-*` + 13 comandos slash (`.opencode/commands/`) + 3 agentes (`.opencode/agents/`) | Nativo |
 | **Claude Code** | `argentina/CLAUDE.md` / `AGENTS.md` | Plugins en `.claude-plugin/marketplace.json` o skills globales (`~/.claude/skills/`) | Nativo |
 | **Claude.ai Projects / Cowork** | Carga manual de `argentina/CLAUDE.md` + perfil | Archivos de `argentina/` | Compatible |
 | **Codex CLI / Cursor / Gemini CLI** | `AGENTS.md` + `argentina/AGENTS.md` | `.agents/skills/ar-*/SKILL.md` | Compatible |
@@ -42,7 +42,7 @@ cd claude-for-legal-argentina
 ### 2. Usar según tu agente
 
 #### Antigravity
-1. **Dentro del repositorio:** abrí la carpeta raíz del repo. Antigravity detecta automáticamente `AGENTS.md`, `argentina/AGENTS.md`, las 12 skills argentinas de `.agents/skills/` y las 118 skills upstream de `.agents/skills.json` (0 colisiones).
+1. **Dentro del repositorio:** abrí la carpeta raíz del repo. Antigravity detecta automáticamente `AGENTS.md`, `argentina/AGENTS.md`, las 13 skills argentinas de `.agents/skills/` y las 118 skills upstream de `.agents/skills.json` (0 colisiones).
 2. **Global (para usar desde cualquier expediente fuera del repo):**
    ```bash
    ./scripts/install-agents.sh --target antigravity
@@ -53,7 +53,7 @@ cd claude-for-legal-argentina
 3. **MCP opcional:** copiá `.agents/mcp_config.example.json` a `.agents/mcp_config.json` (ignorado por git) y habilitá solo los conectores que uses.
 
 #### OpenCode
-1. **Dentro del repositorio:** ejecutá `opencode` desde la carpeta raíz. Carga automáticamente `opencode.json`, las 12 skills `ar-*`, los 12 comandos slash y los 3 agentes personalizados.
+1. **Dentro del repositorio:** ejecutá `opencode` desde la carpeta raíz. Carga automáticamente `opencode.json`, las 13 skills `ar-*`, los 13 comandos slash y los 3 agentes personalizados.
 2. **Global (desde cualquier carpeta):**
    ```bash
    ./scripts/install-agents.sh --target opencode
@@ -96,6 +96,7 @@ Abrí la carpeta raíz del repositorio: todos leen `AGENTS.md`, `argentina/AGENT
 | Skill universal | Comando OpenCode | Función |
 |---|---|---|
 | `ar-setup-legal` | `/setup-legal` | Entrevista inicial y generación de `argentina/legal.local.md` |
+| `ar-ingesta-expediente` | `/ingestar-expediente` | Ingesta una carpeta de expediente real y genera `_dossier/` reusable fuera del repo |
 | `ar-diagnostico` | `/diagnostico` | Diagnóstico jurídico previo (jurisdicción, vía, prescripción, vacíos) |
 | `ar-bucles-revision` | `/revisar-escrito` | Auditoría iterativa de escritos, citas y marcadores |
 | `ar-plazos` | `/plazos` | Cómputo de plazos procesales y administrativos (federal, CABA, PBA) |
@@ -115,6 +116,13 @@ Abrí la carpeta raíz del repositorio: todos leen `AGENTS.md`, `argentina/AGENT
 | `abogado-argentina` | `primary` | Práctica general argentina (federal, CABA, PBA y provincias) |
 | `abogado-santacruz` | `primary` | Especialista en normativa y práctica judicial de Santa Cruz |
 | `auditor-normativo` | `subagent` *(solo lectura)* | Controla citas derogadas, reformas 2023–2026 y marcadores sin editar archivos |
+
+### Trabajar sobre expedientes reales (`_dossier/`)
+
+Podés pasar la ruta de una carpeta de expediente local (descargas de SNE/SIPED Santa Cruz, PJN, MEV o carpeta del estudio) tanto en dos pasos (`/ingestar-expediente` → `/escrito-civil`) como directo desde cualquiera de las 11 skills jurídicas (ej. *"/plazos-sc usando el expediente en `~/causas/perez-c-provincia`"*).
+
+- La skill `ar-ingesta-expediente` genera 5 archivos compactos en `<carpeta_expediente>/_dossier/` (`00_FICHA_CAUSA.md`, `01_CRONOLOGIA_ACTUACIONES.md`, `02_HECHOS_Y_PRUEBA.md`, `03_RESOLUCIONES_Y_PLAZOS.md`, `04_INVENTARIO_ARCHIVOS.md`) que las demás skills reutilizan citando fojas, archivo y fecha verificados.
+- **Privacidad y git:** los expedientes y `_dossier/` **nunca** deben guardarse dentro del repo (`expedientes/`, `casos/` y `_dossier/` están ignorados en `.gitignore`). Recordá el deber de secreto profesional y protección de datos personales (`Ley 25.326`): evaluá anonimizar piezas sensibles o usar modelos locales (p. ej. vía OpenCode) antes de procesar un expediente real.
 
 ### Ejemplos rápidos
 
@@ -143,6 +151,10 @@ Abrí la carpeta raíz del repositorio: todos leen `AGENTS.md`, `argentina/AGENT
 | Administrativo y contencioso | [argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md](argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md) | Ley 1260 + Dec. 181/79, Ley 2600, Ley 3947/2025, Ley 1117, Ley 55, Ley 2658, Ley 3438 (Fiscalía), Ley 3540 (Acceso Info), Ley 3034 (Ética) y jurisprudencia TSJ/CSJN |
 | Contrataciones, LAF y obra pública | [argentina/santacruz/contrataciones-santacruz-CLAUDE.md](argentina/santacruz/contrataciones-santacruz-CLAUDE.md) | Ley 3755/3810 (LAF), Dec. 1678/22, Ley 2743/3571 (Obra Pública), Dec. 0960/24, DI-2026-47 (Subastas), Ley 3974/25 |
 | Empleo público, CCTs y sumarios | [argentina/santacruz/empleo-publico-santacruz-CLAUDE.md](argentina/santacruz/empleo-publico-santacruz-CLAUDE.md) | CCT 2026, Ley 2986, Ley 1615 (Tribunal Disciplinario), Dec. 253/76 (Sumarios), Leyes 1795, 1200, 1831, 1863/86 y 1662 |
+| Tributario provincial (ASIP) | [argentina/santacruz/tributario-santacruz-CLAUDE.md](argentina/santacruz/tributario-santacruz-CLAUDE.md) | Ley 3486/3934 (Código Fiscal), Ley 3485 (Impositiva), Ley 3470 (ASIP), RIGI Ley 3912, Leyes 3996 y 4011/2026, Ley 3877 |
+| Energía, minería, aguas, ambiente y CAP | [argentina/santacruz/energia-mineria-ambiente-santacruz-CLAUDE.md](argentina/santacruz/energia-mineria-ambiente-santacruz-CLAUDE.md) | Ley 3854 (EnerMin), Ley 990 (Minería), Ley 3751/Dec. 1494/22, Ley 1451 (Aguas), Leyes 2567, 3123, 3466, 2373 y 3798 |
+| Educación provincial (CPE) | [argentina/santacruz/educacion-santacruz-CLAUDE.md](argentina/santacruz/educacion-santacruz-CLAUDE.md) | Decretos 1609/69, 813/78, 834/13, 280/17, 595/17; Resoluciones 2024–2026 y Acuerdos CPE 2023–2026 |
+| Obra social provincial (CSS) | [argentina/santacruz/salud-obra-social-santacruz-CLAUDE.md](argentina/santacruz/salud-obra-social-santacruz-CLAUDE.md) | Ley 3677 *(deroga Ley 364)*, Dec. 0252/20 mod. Dec. 0379/22, amparo Ley 1117 y cautelares Ley 3947/2025 |
 | Laboral | [argentina/santacruz/laboral-santacruz-CLAUDE.md](argentina/santacruz/laboral-santacruz-CLAUDE.md) | Ley 1444, Ley 2450, Ley 1620, Ley 26.844 *(reformas 2024–2026)*, Ley 27.348 *(sin adhesión provincial)*, Ley 27.802 |
 | Penal y contravencional | [argentina/santacruz/penal-santacruz-CLAUDE.md](argentina/santacruz/penal-santacruz-CLAUDE.md) | Ley 2424 (act. 2025 c/ Leyes 3886 y 3915), Ley 3125, Ley 2378, Ley 3950 art. 36 |
 | Previsional (CPS no transferida) | [argentina/santacruz/previsional-santacruz-CLAUDE.md](argentina/santacruz/previsional-santacruz-CLAUDE.md) | Ley 1782, Ley 3841/2023 *(deroga aporte solidario en pasividad)*, Ley 1260, Ley 2600 |
@@ -195,12 +207,12 @@ QUICKSTART.md               # Guía rápida de plugins upstream
 CONNECTORS.md               # Referencia de conectores MCP
 opencode.json               # Configuración nativa de OpenCode
 .agents/                    # Skills universales (ar-*), skills.json y plantilla MCP
-.opencode/                  # Comandos slash (12) y agentes personalizados (3)
+.opencode/                  # Comandos slash (13) y agentes personalizados (3)
 .claude-plugin/             # Marketplace para Claude Code
 argentina/                  # Fuente de verdad de perfiles, doctrina y skills argentinas
   AGENTS.md                 # Reglas de directorio para argentina/
   santacruz-CLAUDE.md       # Perfil maestro de Santa Cruz
-  santacruz/                # Perfiles laboral, penal, previsional, familia y plazos SC
+  santacruz/                # 11 perfiles modulares SC (contrataciones, empleo, tributario, energía, educación, CSS, laboral, penal, previsional, familia y plazos)
   administrativo/           # 18 perfiles provinciales (incluye Santa Cruz) + plantilla
   civil/ consumidor/ contratos/ especialidades/ familia/ laboral/ penal/ previsional/ transito/ evals/
 instaladores/               # Actualización automática local (con y sin git)
