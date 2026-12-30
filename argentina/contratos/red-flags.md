@@ -1,6 +1,6 @@
 # Red flags para revisión de contratos · Derecho argentino
 
-Lista de alertas prioritarias para análisis automatizado de contratos bajo derecho argentino continental. Ordenadas por nivel de riesgo.
+Lista de alertas prioritarias para análisis automatizado de contratos bajo derecho argentino. Ordenadas por nivel de riesgo.
 
 ---
 

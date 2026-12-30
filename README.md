@@ -1,8 +1,8 @@
 # claude-for-legal · Adaptación Argentina
 
-Perfiles jurídicos, skills y flujos de trabajo listos para **práctica legal argentina** (derecho continental), preparados para funcionar de forma nativa en **Antigravity, OpenCode, Claude Code, Claude.ai Projects / Cowork, Codex CLI, Cursor y Gemini CLI**.
+**Sistema de perfiles jurídicos, skills y agentes de IA para práctica legal argentina**, con cobertura nacional actualizada a 2026 y una suite provincial profunda de la **Provincia de Santa Cruz**. Funciona de forma nativa en **Antigravity, OpenCode, Claude Code, Claude.ai Projects / Cowork, Codex CLI, Cursor y Gemini CLI**.
 
-El repositorio cubre derecho argentino nacional/federal (`CCCN`, `LCT` actualizada a **Ley 27.802**, `LDC`, `LGS`, `CPCCN`, `CPCCBA`, `LNPA`), 18 perfiles provinciales de derecho administrativo y una **suite completa de la Provincia de Santa Cruz** (civil y comercial, plazos, administrativo/contencioso, laboral, penal/contravencional, previsional CPS y familia).
+Incluye derecho nacional/federal (`CCCN`, `LCT` actualizada a **Ley 27.802**, `LDC`, `LGS`, `CPCCN`, `CPCCBA`, `LNPA`), 18 perfiles provinciales de derecho administrativo y perfiles especializados de **Santa Cruz** (civil y comercial, plazos, administrativo/contencioso, contrataciones y obra pública, empleo público y sumarios, laboral, penal/contravencional, previsional CPS y familia).
 
 > **Principio de diseño:** cero invención de fallos, artículos o vigencias. Cada dato normativo lleva etiqueta explícita de certeza (`[CONFIRMADO]`, `[A VERIFICAR]`, `[PENDIENTE]`), y cada vacío probatorio o plazo fatal emite un marcador visible.
 
@@ -140,7 +140,9 @@ Abrí la carpeta raíz del repositorio: todos leen `AGENTS.md`, `argentina/AGENT
 |---|---|---|
 | Maestro, civil/comercial, tasas, abogacía y organización judicial | [argentina/santacruz-CLAUDE.md](argentina/santacruz-CLAUDE.md) | Ley 1418/3453, Ley 3950, Ley 3271, Ley 2804, Ley 1600 (act. 2026), Ley 3628/Dec. 1144, Ley 3910 *(deroga Ley 2552)*, Ley 3947, Ley 3929 *(Ley 2052 derogada por Ley 3858)* |
 | Plazos procesales (civil y comercial) | [argentina/santacruz/plazos-santacruz-SKILL.md](argentina/santacruz/plazos-santacruz-SKILL.md) | Receso 21/12 al 31/01, notif. electrónica, cargo art. 124, Ley 3950 |
-| Administrativo y contencioso | [argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md](argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md) | Ley 1260 + Dec. 181/79, Ley 2600, Ley 3947/2025, Ley 1117, Ley 55, Ley 2658 |
+| Administrativo y contencioso | [argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md](argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md) | Ley 1260 + Dec. 181/79, Ley 2600, Ley 3947/2025, Ley 1117, Ley 55, Ley 2658, Ley 3438 (Fiscalía), Ley 3540 (Acceso Info), Ley 3034 (Ética) y jurisprudencia TSJ/CSJN |
+| Contrataciones, LAF y obra pública | [argentina/santacruz/contrataciones-santacruz-CLAUDE.md](argentina/santacruz/contrataciones-santacruz-CLAUDE.md) | Ley 3755/3810 (LAF), Dec. 1678/22, Ley 2743/3571 (Obra Pública), Dec. 0960/24, DI-2026-47 (Subastas), Ley 3974/25 |
+| Empleo público, CCTs y sumarios | [argentina/santacruz/empleo-publico-santacruz-CLAUDE.md](argentina/santacruz/empleo-publico-santacruz-CLAUDE.md) | CCT 2026, Ley 2986, Ley 1615 (Tribunal Disciplinario), Dec. 253/76 (Sumarios), Leyes 1795, 1200, 1831, 1863/86 y 1662 |
 | Laboral | [argentina/santacruz/laboral-santacruz-CLAUDE.md](argentina/santacruz/laboral-santacruz-CLAUDE.md) | Ley 1444, Ley 2450, Ley 1620, Ley 26.844 *(reformas 2024–2026)*, Ley 27.348 *(sin adhesión provincial)*, Ley 27.802 |
 | Penal y contravencional | [argentina/santacruz/penal-santacruz-CLAUDE.md](argentina/santacruz/penal-santacruz-CLAUDE.md) | Ley 2424 (act. 2025 c/ Leyes 3886 y 3915), Ley 3125, Ley 2378, Ley 3950 art. 36 |
 | Previsional (CPS no transferida) | [argentina/santacruz/previsional-santacruz-CLAUDE.md](argentina/santacruz/previsional-santacruz-CLAUDE.md) | Ley 1782, Ley 3841/2023 *(deroga aporte solidario en pasividad)*, Ley 1260, Ley 2600 |
@@ -251,4 +253,4 @@ Se publica bajo licencia dual: uso no comercial libre con atribución; uso comer
 ## Autoría y mantenimiento
 
 - **Autor original de la adaptación argentina:** Dr. Cristian Aboitiz · [@abogadoaboitiz](https://x.com/abogadoaboitiz) · Abogado (CPACF), CABA y GBA.
-- **Ampliación provincial de Santa Cruz y adaptación multi-agente (Antigravity / OpenCode):** rama `santa-cruz` (diciembre 2026).
+- **Ampliación provincial de Santa Cruz, integración normativa ministerial y adaptación multi-agente (Antigravity, OpenCode, Codex CLI, Cursor, Gemini CLI):** **Mariano** · [@marianodevel](https://github.com/marianodevel) (diciembre 2026).

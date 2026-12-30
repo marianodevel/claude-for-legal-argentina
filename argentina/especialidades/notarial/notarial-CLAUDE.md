@@ -34,7 +34,7 @@ Este perfil cubre práctica notarial argentina: escrituras traslativas de domini
 - PBA (Decreto-Ley 9020/78): referencia general. Ver notarial-PBA-CLAUDE.md para disposiciones del Colegio y GEDONO.
 - Otras provincias: cada provincia tiene su ley orgánica notarial propia. `[VERIFICAR VIGENCIA]` en cada jurisdicción.
 
-No aplica principios de common law notarial. El régimen argentino es de notariado de tipo latino con fe pública, protocolo y responsabilidad civil y penal propias del sistema continental.
+No aplica principios de common law notarial. El régimen argentino es de notariado de tipo latino con fe pública, protocolo y responsabilidad civil y penal propias del ordenamiento argentino.
 
 ---
 
