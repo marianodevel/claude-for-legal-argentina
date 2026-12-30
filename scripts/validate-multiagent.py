@@ -141,6 +141,8 @@ def main() -> int:
         "argentina/santacruz-CLAUDE.md",
         "argentina/santacruz/plazos-santacruz-SKILL.md",
         "argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md",
+        "argentina/santacruz/contrataciones-santacruz-CLAUDE.md",
+        "argentina/santacruz/empleo-publico-santacruz-CLAUDE.md",
         "argentina/santacruz/laboral-santacruz-CLAUDE.md",
         "argentina/santacruz/penal-santacruz-CLAUDE.md",
         "argentina/santacruz/previsional-santacruz-CLAUDE.md",

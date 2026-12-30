@@ -16,7 +16,9 @@
 |---|---|---|
 | Civil y comercial (este archivo) | `argentina/santacruz-CLAUDE.md` | Ley 1418 (CPCC), Ley 3453, Ley 3950, Ley 1600, Ley 3271 |
 | Plazos procesales (civil y comercial) | `argentina/santacruz/plazos-santacruz-SKILL.md` | Ley 1418, Ley 3453, Regl. Justicia, Notif. Electrónicas, Ley 3950 |
-| Derecho administrativo y contencioso | `argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md` | Ley 1260 + Dec. 181/79, Ley 2600, Ley 1117, Ley 55, Ley 2658 |
+| Derecho administrativo y contencioso | `argentina/administrativo/administrativo-SANTACRUZ-CLAUDE.md` | Ley 1260 + Dec. 181/79, Ley 2600, Ley 1117, Ley 55, Ley 2658, Ley 3438 (Fiscalía), Ley 3540 (Acceso Info), Ley 3034 (Ética), jurisprudencia TSJ/CSJN |
+| Contrataciones, LAF y obra pública | `argentina/santacruz/contrataciones-santacruz-CLAUDE.md` | Ley 3755/3810 (LAF), Dec. 1678/22, Ley 2743/3571, Dec. 0960/24, DI-2026-47, Ley 3974/25 |
+| Empleo público, CCTs y sumarios | `argentina/santacruz/empleo-publico-santacruz-CLAUDE.md` | CCT 2026, Ley 2986, Ley 1615, Dec. 253/76, Leyes 1795, 1200, 1831, 1863/86, 1662 |
 | Derecho laboral | `argentina/santacruz/laboral-santacruz-CLAUDE.md` | Ley 1444, Ley 2450, Ley 1620, Ley 26.844 (nacional) |
 | Derecho penal y contravencional | `argentina/santacruz/penal-santacruz-CLAUDE.md` | Ley 2424 (act. 2025), Ley 3125, Ley 2378 |
 | Derecho previsional (CPS provincial) | `argentina/santacruz/previsional-santacruz-CLAUDE.md` | Ley 1782 (CPS no transferida), Ley 1260, Ley 2600 |
